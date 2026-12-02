@@ -81,6 +81,11 @@
    "day": "2026-11-23",
    "kind": "deposited",
    "text": "depunere la Secretarul general pentru exercitarea dreptului de sesizare asupra constitutionalitatii legii"
+  },
+  {
+   "day": "2026-11-28",
+   "kind": "sent_to_president",
+   "text": "trimitere la Presedintele României pentru promulgare"
   }
  ],
  "title": "Proiect de Lege privind aprobarea plăţii cotizaţiilor de participare a Directoratului Naţional de Securitate Cibernetică la Forumul Internaţional al Echipelor de Răspuns la Incidente de Securitate Cibernetică (Forum of Incident Response and Security Teams-FIRST) şi la Forumul TF/CSIRT Trusted Introducer (TI)",
