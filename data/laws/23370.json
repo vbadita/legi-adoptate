@@ -10,7 +10,7 @@
   {
    "adopted_on": "2026-11-25",
    "chamber": "Camera Deputaților",
-   "confirmed": false,
+   "confirmed": true,
    "public_vote": {
     "abtineri": 0,
     "chamber": "Camera Deputaților",
@@ -45,7 +45,7 @@
   "number": "L286/2026",
   "url": "https://senat.ro/legis/lista.aspx?nr_cls=L286&an_cls=2026#ListaDocumente"
  },
- "text_pdf": null,
+ "text_pdf": "https://www.cdep.ro/ords/pls/proiecte/docs?2026/pl482_pr482_26.pdf",
  "timeline": [
   {
    "day": "2026-06-15",
@@ -75,12 +75,17 @@
   {
    "day": "2026-11-23",
    "kind": "other",
-   "text": "înscris pe ordinea de zi a plenului Camerei Deputatilor pentru sedinţele Camerei Deputaţilor din zilele de 23 si 25 noiembrie 2026 dezbatere în plenul Camerei Deputatilor consultati stenograma sedintei"
+   "text": "înscris pe ordinea de zi a plenului Camerei Deputatilor pentru sedinţele Camerei Deputaţilor din zilele de 23 si 25 noiembrie 2026 dezbatere în plenul Camerei Deputatilor consultati stenograma sedintei sau înregistrarea video"
   },
   {
    "day": "2026-11-25",
    "kind": "adopted",
-   "text": "adoptat de Camera Deputatilor rezultat vot pentru=278, contra=0, abtineri=0, nu au votat=1 consultati stenograma sedintei"
+   "text": "adoptat de Camera Deputatilor rezultat vot pentru=278, contra=0, abtineri=0, nu au votat=1 consultati stenograma sedintei Forma adoptată de Cameră Forma pentru promulgare PA"
+  },
+  {
+   "day": "2026-12-07",
+   "kind": "deposited",
+   "text": "depunere la Secretarul general pentru exercitarea dreptului de sesizare asupra constitutionalitatii legii"
   }
  ],
  "title": "Proiect de Lege pentru completarea art.279 din Legea nr.286/2009 privind Codul penal",
