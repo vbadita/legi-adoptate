@@ -1,0 +1,37 @@
+{
+ "attempts": 1,
+ "checked_against_text": false,
+ "explanation": {
+  "ce_se_schimba": [
+   {
+    "citat": "sunt înregistrate potrivit Legii societăților nr. 31/1990, republicată, cu modificările și completările ulterioare, Legii cooperației agricole nr. 566/2004, cu modificările și completările ulterioare și Ordonanței Guvernului nr. 37/2005",
+    "text": "Se stabilesc formele de înregistrare pentru beneficiari, care trebuie să fie înregistrate conform Legii societăților nr. 31/1990, Legii cooperației agricole nr. 566/2004 sau Ordonanței Guvernului nr. 37/2005."
+   },
+   {
+    "citat": "Coduri CAEN eligibile 1. 1011 - Prelucrarea și conservarea cărnii 2. 1012 - Prelucrarea și conservarea cărnii de pasăre 3. 1013 - Fabricarea produselor din carne ... 17. 1082 - Fabricarea produselor din cacao, a ciocolatei și a produselor zaharoase",
+    "text": "Se actualizează anexa care conține codurile CAEN eligibile pentru program, incluzând activități precum prelucrarea cărnului, a peștelemui, a cartofilor, fabricarea uleiurilor, a produselor lactate, a pâinii și a zahărului."
+   }
+  ],
+  "cine_este_afectat": [
+   "Societățile comerciale din industria alimentară",
+   " Cooperativele agricole",
+   "Grupuri și organizații de producători"
+  ],
+  "de_cand": null,
+  "pe_scurt": "Legea aprobă Ordonanța de urgență a Guvernului nr. 65/2023 privind Programul național de dezvoltare și susținere a industriei alimentare INVESTALIM 2023-2026, cu modificări referitoare la înregistrarea entităților eligibile și codurile CAEN.",
+  "tip": "aprobarea unei ordonanțe",
+  "titlu_simplu": "Programul INVESTALIM pentru industria alimentară"
+ },
+ "generated_at": "2026-12-09T18:39:34+00:00",
+ "idp": 21166,
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": 5,
+ "round": 1,
+ "scanned": true,
+ "source": {
+  "label": "senat: forma adoptată",
+  "sha256": "47d74a3751154c29ce09abbb562ae39bc86a4a54b6ecd027a533499ef9ab0a5e",
+  "url": "https://www.senat.ro/legis/PDF/2023/23L421FS.PDF"
+ },
+ "status": "ok"
+}

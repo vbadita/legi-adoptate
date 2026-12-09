@@ -1,0 +1,45 @@
+{
+ "attempts": 1,
+ "checked_against_text": true,
+ "explanation": {
+  "ce_se_schimba": [
+   {
+    "citat": "a) dublul valorii garanției, pentru ambalajele din plastic; b) valoarea garanției, pentru ambalajele din metal și sticlă;",
+    "text": "Cuantumul contribuției pentru ambalajele primare nereutilizabile se stabilește ca dublul valorii garanției pentru plastic și valoarea garanției pentru metal și sticlă."
+   },
+   {
+    "citat": "începând cu anul de raportare 2026, contribuția prevăzută la pct. 1 se datorează numai dacă rata anuală efectivă de returnare este mai mică decât rata anuală de referință",
+    "text": "Începând cu anul 2026, contribuția se datorează doar dacă rata anuală efectivă de returnare este mai mică decât rata anuală de referință."
+   },
+   {
+    "citat": "contribuția prevăzută la pct. 1 nu se datorează pentru perioada de implementare cuprinsă între 1 ianuarie și 31 decembrie 2024;",
+    "text": "Contribuția nu se datorează pentru perioada cuprinsă între 1 ianuarie și 31 decembrie 2024."
+   },
+   {
+    "citat": "O dată la trei ani, începând cu data intrării în vigoare a prezentei dispoziții, valoarea garanției aferente sistemului de garanție-returnare poate fi actualizată prin hotărâre a Guvernului",
+    "text": "Valoarea garanției aferente sistemului de garanție-returnare poate fi actualizată o dată la trei ani prin hotărâre a Guvernului."
+   }
+  ],
+  "cine_este_afectat": [
+   "Operatorii economici responsabili cu ambalajele",
+   "Administrația Fondului pentru Mediu",
+   "Guvernul României"
+  ],
+  "de_cand": null,
+  "pe_scurt": "Legea aprobă o ordonanță de urgență care modifică regulile privind contribuțiile pentru ambalajele nereutilizabile din Fondul pentru mediu și stabilește posibilitatea actualizării valorii garanției pentru ambalaje o dată la trei ani.",
+  "tip": "aprobarea unei ordonanțe",
+  "titlu_simplu": "Modificări privind Fondul pentru mediu și sistemul de garanție-returnare"
+ },
+ "generated_at": "2026-12-09T18:39:41+00:00",
+ "idp": 22227,
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": 5,
+ "round": 1,
+ "scanned": false,
+ "source": {
+  "label": "camera: forma pentru promulgare",
+  "sha256": "6d3b09be53d462c2908f94b28460ab18f4b818d9b1888b7a07df7f9ed86a722e",
+  "url": "https://www.cdep.ro/ords/pls/proiecte/docs?2025/pl051_pr051_25.pdf"
+ },
+ "status": "ok"
+}

@@ -1,0 +1,15 @@
+{
+ "generated_at": "2026-12-09T18:40:06+00:00",
+ "idp": 22989,
+ "prompt_version": 5,
+ "reason": "unexpected gemini response",
+ "round": 1,
+ "scanned": true,
+ "source": {
+  "label": "senat: forma adoptată",
+  "sha256": "cb25f5f5232b473aa1efad0ee4e1231547f6041ac8c7820688176a9013c32004",
+  "url": "https://www.senat.ro/legis/PDF/2025/25L609FS.PDF"
+ },
+ "status": "rejected",
+ "tries": 1
+}

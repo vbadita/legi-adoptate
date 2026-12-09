@@ -1,0 +1,34 @@
+{
+ "attempts": 1,
+ "checked_against_text": true,
+ "explanation": {
+  "ce_se_schimba": [
+   {
+    "citat": "persoanele ale căror drepturi sunt stabilite prin Decretul-lege nr. 118/1990 ... personalul monahal al cultelor recunoscute, aflat în evidenţa Secretariatului de Stat pentru Culte.",
+    "text": "Se introduc categorii noi de persoane exceptate sau cu reglementări specifice privind sănătatea și contribuțiile, cum sunt cei persecutați politic, veteranii de război, revoluționarii și personalul monahal."
+   }
+  ],
+  "cine_este_afectat": [
+   "Persoanele persecutate politic, deportate sau constituite în prizonieri",
+   "Magistrații înlăturați din justiție pentru considerente politice",
+   "Veteranii de război, invalizii și văduvele de război",
+   "Personalul monahal al cultelor recunoscute"
+  ],
+  "de_cand": "la trei zile de la data publicării în Monitorul Oficial al României, Partea I, şi se aplică începând cu drepturile aferente lunii ianuarie 2027",
+  "pe_scurt": "Legea aduce modificări la Legea reformei în domeniul sănătății și la Codul fiscal, vizând anumite categorii de persoane și personalul monahal. Se stabilesc reguli noi privind contribuțiile de asigurări sociale de sănătate.",
+  "tip": "modificarea unor legi",
+  "titlu_simplu": "Modificări privind sănătatea și Codul fiscal pentru anumite categorii"
+ },
+ "generated_at": "2026-12-09T18:39:46+00:00",
+ "idp": 22789,
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": 5,
+ "round": 1,
+ "scanned": false,
+ "source": {
+  "label": "camera: forma pentru promulgare",
+  "sha256": "85a7cf6ac9b22d5ddea95f3c08cca87f4f5bfcadddc31af92d92c83ddf1fbdc2",
+  "url": "https://www.cdep.ro/ords/pls/proiecte/docs?2025/pl506_pr506_25_(1).pdf"
+ },
+ "status": "ok"
+}

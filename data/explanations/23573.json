@@ -1,0 +1,36 @@
+{
+ "attempts": 1,
+ "checked_against_text": false,
+ "explanation": {
+  "ce_se_schimba": [
+   {
+    "citat": "Prestatorii de servicii de plată care operează distribuitoare automate de numerar - ATM au obligația de a pune la dispoziția utilizatorilor... opțiunea introducerii unei sume personalizate pentru retragerea de numerar...",
+    "text": "Prestatorii de servicii de plată care operează bancomate trebuie să ofere opțiunea de a introduce o sumă personalizată pentru retragerea de numerar, indiferent de cine a emis cardul sau de moneda contului."
+   },
+   {
+    "citat": "...art.221^1 alin.(1) și (2) în situația în care sunt afectate sau pot fi afectate interesele consumatorilor, și se sancționează cu amendă de la 50.000 lei la 100.000 lei.",
+    "text": "Încălcarea acestei obligații, în situația în care sunt afectate sau pot fi afectate interesele consumatorilor, se sancționează cu amendă de la 50.000 lei la 100.000 lei."
+   }
+  ],
+  "cine_este_afectat": [
+   "Prestatorii de servicii de plată care operează distribuitoare automate de numerar - ATM",
+   "Utilizatorii cardurilor emise de prestatori de servicii de plată"
+  ],
+  "de_cand": "în termen de 120 de zile de la data publicării în Monitorul Oficial al României, Partea I",
+  "pe_scurt": "Legea obligă furnizorii de bancomate să ofere utilizatorilor opțiunea de a introduce o sumă personalizată pentru retragerea de numerar. Nerespectarea acestei obligații constituie contravenție și se sancționează cu amendă.",
+  "tip": "modificarea unor legi",
+  "titlu_simplu": "Opțiunea de sumă personalizată la bancomate"
+ },
+ "generated_at": "2026-12-09T18:40:18+00:00",
+ "idp": 23573,
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": 5,
+ "round": 1,
+ "scanned": true,
+ "source": {
+  "label": "senat: forma adoptată",
+  "sha256": "d973aad5449d9f7d973fa0e1d0c627bfd7569cfffdfb0a998cacf86fc8729d8c",
+  "url": "https://www.senat.ro/legis/PDF/2026/26L517FS.PDF"
+ },
+ "status": "ok"
+}

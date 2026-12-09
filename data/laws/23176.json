@@ -1,0 +1,93 @@
+{
+ "character": "ordinar",
+ "decisional_chamber": "Camera Deputaților",
+ "idp": 23176,
+ "law": null,
+ "monitor": null,
+ "number": "PL-x nr. 290/2026",
+ "promulgation": null,
+ "rounds": [
+  {
+   "adopted_on": "2026-12-09",
+   "chamber": "Camera Deputaților",
+   "confirmed": false,
+   "public_vote": {
+    "abtineri": 6,
+    "chamber": "Camera Deputaților",
+    "contra": 0,
+    "day": "2026-12-09",
+    "nu_au_votat": 1,
+    "pentru": 237
+   },
+   "round": 1,
+   "steps": [
+    {
+     "chamber": "Senat",
+     "day": "2026-03-30",
+     "kind": "adopted",
+     "vote": null
+    },
+    {
+     "chamber": "Camera Deputaților",
+     "day": "2026-12-09",
+     "kind": "adopted",
+     "vote": {
+      "abtineri": 6,
+      "contra": 0,
+      "nu_au_votat": 1,
+      "pentru": 237
+     }
+    }
+   ]
+  }
+ ],
+ "senate": {
+  "number": "L135/02.03.2026",
+  "url": "https://senat.ro/legis/lista.aspx?nr_cls=L135&an_cls=2026#ListaDocumente"
+ },
+ "text_pdf": null,
+ "timeline": [
+  {
+   "day": "2026-03-30",
+   "kind": "adopted",
+   "text": "adoptat de Senat adoptare cu respectarea prevederilor art.76 alin.(2) din Constitutia României Forma adoptată de Senat CD"
+  },
+  {
+   "day": "2026-04-01",
+   "kind": "other",
+   "text": "prezentare în Biroul Permanent al Camerei Deputatilor Adresa Senatului Adresa Guvernului înregistrat la Camera Deputatilor pentru dezbatere trimis pentru raport la: Comisia pentru politică economică, reformă şi privatizare Comisia pentru buget, finanţe şi bănci termen depunere amendamente: 16.04.2026 termen depunere raport: 28.04.2026 trimis pentru aviz la: Comisia pentru industrii şi servicii Comisia juridică, de disciplină şi imunităţi Comisia pentru tehnologia informaţiei şi comunicaţiilor"
+  },
+  {
+   "day": "2026-04-29",
+   "kind": "other",
+   "text": "primire aviz de la: Comisia juridică, de disciplină şi imunităţi"
+  },
+  {
+   "day": "2026-06-15",
+   "kind": "other",
+   "text": "primire aviz de la: Comisia pentru tehnologia informaţiei şi comunicaţiilor"
+  },
+  {
+   "day": "2026-09-09",
+   "kind": "other",
+   "text": "primire aviz de la: Comisia pentru industrii şi servicii"
+  },
+  {
+   "day": "2026-10-13",
+   "kind": "other",
+   "text": "primire raport favorabil de la: Comisia pentru politică economică, reformă şi privatizare Comisia pentru buget, finanţe şi bănci face parte din categoria legilor ordinare"
+  },
+  {
+   "day": "2026-12-07",
+   "kind": "other",
+   "text": "înscris pe ordinea de zi a plenului Camerei Deputatilor pentru şedinţele Camerei Deputaţilor din zilele de 7 şi 9 decembrie 2026 dezbatere în plenul Camerei Deputatilor consultati stenograma sedintei"
+  },
+  {
+   "day": "2026-12-09",
+   "kind": "adopted",
+   "text": "adoptat de Camera Deputatilor rezultat vot pentru=237, contra=0, abtineri=6, nu au votat=1"
+  }
+ ],
+ "title": "Proiect de Lege pentru modificarea şi completarea Legii nr.126/2018 privind pieţele de instrumente financiare",
+ "url": "https://www.cdep.ro/ords/pls/proiecte/upl_pck2015.proiect?cam=2&idp=23176"
+}

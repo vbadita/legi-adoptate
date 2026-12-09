@@ -1,0 +1,40 @@
+{
+ "attempts": 1,
+ "checked_against_text": false,
+ "explanation": {
+  "ce_se_schimba": [
+   {
+    "citat": "La articolul 146, alineatele (5^6)-(5^9) se abrogă.",
+    "text": "Se abrogă alineatele (5^6)-(5^9) ale articolului 146."
+   },
+   {
+    "citat": "Contribuția se plătește până la data de 25 a lunii următoare celei pentru care se plătesc veniturile.",
+    "text": "Contribuția de asigurări sociale se plătește până la data de 25 a lunii următoare celei pentru care se plătesc veniturile."
+   },
+   {
+    "citat": "Prevederile art. 154 alin. (1) lit. r) și s) se aplică în mod corespunzător.",
+    "text": "Prevederile art. 154 alin. (1) lit. r) și s) se aplică în mod corespunzător."
+   }
+  ],
+  "cine_este_afectat": [
+   "Contribuabili",
+   "Persoane care obțin venituri supuse contribuțiilor de asigurări sociale"
+  ],
+  "de_cand": null,
+  "pe_scurt": "Legea modifică modul în care se calculează și se plătesc anumite contribuții sociale obligatorii prevăzute în Codul fiscal.",
+  "tip": "modificarea unor legi",
+  "titlu_simplu": "Modificarea Codului fiscal privind contribuțiile"
+ },
+ "generated_at": "2026-12-09T18:39:23+00:00",
+ "idp": 20661,
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": 5,
+ "round": 1,
+ "scanned": true,
+ "source": {
+  "label": "senat: forma adoptată",
+  "sha256": "37c300c374f0592fbc3ad528dfd5269f4c61a143dc066f603745aa7b5124684c",
+  "url": "https://www.senat.ro/legis/PDF/2023/23L170FS.PDF"
+ },
+ "status": "ok"
+}

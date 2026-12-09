@@ -1,0 +1,98 @@
+{
+ "character": "ordinar",
+ "decisional_chamber": "Camera Deputaților",
+ "idp": 22227,
+ "law": null,
+ "monitor": null,
+ "number": "PL-x nr. 51/2025",
+ "promulgation": null,
+ "rounds": [
+  {
+   "adopted_on": "2026-12-09",
+   "chamber": "Camera Deputaților",
+   "confirmed": true,
+   "public_vote": {
+    "abtineri": 47,
+    "chamber": "Camera Deputaților",
+    "contra": 0,
+    "day": "2026-12-09",
+    "nu_au_votat": 45,
+    "pentru": 141
+   },
+   "round": 1,
+   "steps": [
+    {
+     "chamber": "Senat",
+     "day": "2025-02-19",
+     "kind": "adopted",
+     "vote": null
+    },
+    {
+     "chamber": "Camera Deputaților",
+     "day": "2026-12-09",
+     "kind": "adopted",
+     "vote": {
+      "abtineri": 47,
+      "contra": 0,
+      "nu_au_votat": 45,
+      "pentru": 141
+     }
+    }
+   ]
+  }
+ ],
+ "senate": {
+  "number": "L6/2025",
+  "url": "https://senat.ro/legis/lista.aspx?nr_cls=L6&an_cls=2025#ListaDocumente"
+ },
+ "text_pdf": "https://www.cdep.ro/ords/pls/proiecte/docs?2025/pl051_pr051_25.pdf",
+ "timeline": [
+  {
+   "day": "2025-02-19",
+   "kind": "adopted",
+   "text": "proiectul de lege pentru aprobarea ordonantei de urgenta adoptat de Senat adoptare cu respectarea prevederilor art.76 alin.(2) din Constitutia României Forma adoptată de Senat CD"
+  },
+  {
+   "day": "2025-02-24",
+   "kind": "other",
+   "text": "prezentare în Biroul Permanent al Camerei Deputatilor Adresa Guvernului Adresa Senatului înregistrat la Camera Deputatilor pentru dezbatere trimis pentru raport la: Comisia pentru politică economică, reformă şi privatizare Comisia pentru mediu şi echilibru ecologic termen depunere amendamente: 06.03.2025 termen depunere raport: 18.03.2025 trimis pentru aviz la: Comisia pentru buget, finanţe şi bănci Comisia pentru industrii şi servicii Comisia pentru administraţie publică şi amenajarea teritoriu"
+  },
+  {
+   "day": "2025-03-20",
+   "kind": "other",
+   "text": "primire aviz de la: Comisia juridică, de disciplină şi imunităţi"
+  },
+  {
+   "day": "2025-03-26",
+   "kind": "other",
+   "text": "primire aviz de la: Comisia pentru administraţie publică şi amenajarea teritoriului"
+  },
+  {
+   "day": "2025-04-16",
+   "kind": "other",
+   "text": "primire aviz de la: Comisia pentru industrii şi servicii"
+  },
+  {
+   "day": "2026-12-07",
+   "kind": "other",
+   "text": "înscris pe ordinea de zi a plenului Camerei Deputatilor (sub rezerva depunerii raportului) pentru şedinţele Camerei Deputaţilor din zilele de 7 şi 9 decembrie 2026"
+  },
+  {
+   "day": "2026-12-09",
+   "kind": "other",
+   "text": "primire raport favorabil aprobarii ordonantei de urgenta (10 amend. admise) de la: Comisia pentru politică economică, reformă şi privatizare Comisia pentru mediu şi echilibru ecologic face parte din categoria legilor ordinare"
+  },
+  {
+   "day": "2026-12-09",
+   "kind": "adopted",
+   "text": "proiectul de lege pentru aprobarea ordonantei de urgenta adoptat de Camera Deputatilor titlu: LEGE privind aprobarea Ordonanţei de urgenţă a Guvernului nr.154/2024 pentru modificarea şi completarea Ordonanţei de urgenţă a Guvernului nr.196/2005 privind Fondul pentru mediu, precum şi pentru completarea art.10 din Legea nr. 249/2015 privind modalitatea de gestionare a ambalajelor şi a deşeurilor de ambalaje rezultat vot pentru=141, contra=0, abtineri=47, nu au votat=45 Forma adoptată de Cameră For"
+  },
+  {
+   "day": "2026-12-09",
+   "kind": "deposited",
+   "text": "depunere la Secretarul general pentru exercitarea dreptului de sesizare asupra constitutionalitatii legii"
+  }
+ ],
+ "title": "Proiect de Lege privind aprobarea Ordonanţei de urgenţă a Guvernului nr.154/2024 pentru modificarea şi completarea Ordonanţei de urgenţă a Guvernului nr.196/2005 privind Fondul pentru mediu",
+ "url": "https://www.cdep.ro/ords/pls/proiecte/upl_pck2015.proiect?cam=2&idp=22227"
+}
