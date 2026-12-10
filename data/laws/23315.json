@@ -6,7 +6,11 @@
   "day": "2026-06-26",
   "number": "109/2026"
  },
- "monitor": null,
+ "monitor": {
+  "day": "2026-06-26",
+  "number": "528/2026",
+  "verified": false
+ },
  "number": "PL-x nr. 443/2026",
  "promulgation": null,
  "rounds": [
@@ -78,7 +82,7 @@
   {
    "day": "2026-06-26",
    "kind": "sent_to_president",
-   "text": "trimitere la Presedintele României pentru promulgare promulgata prin Decret nr. 348/2026 devine Legea nr.109/2026"
+   "text": "trimitere la Presedintele României pentru promulgare promulgata prin Decret nr. 348/2026 devine Legea nr. 109/2026"
   }
  ],
  "title": "Proiect de Lege privind aprobarea Ordonanţei de urgenţă a Guvernului nr.34/2026 pentru completarea art.10 din Ordonanţa de urgenţă a Guvernului nr.89/2022 privind înfiinţarea, administrarea şi dezvoltarea infrastructurilor şi serviciilor informatice de tip cloud utilizate de autorităţile şi instituţiile publice şi pentru modificarea art.II alin.(5) din Legea nr.102/2024 privind aprobarea Ordonanţei Guvernului nr.8/2024 pentru modificarea Ordonanţei de urgenţă a Guvernului nr.124/2021 privind stabilirea cadrului instituţional şi financiar pentru gestionarea fondurilor europene alocate României prin Mecanismul de redresare şi rezilienţă, precum şi pentru modificarea şi completarea Ordonanţei de urgenţă a Guvernului nr.155/2020 privind unele măsuri pentru elaborarea Planului naţional de redresare şi rezilienţă necesar României pentru accesarea de fonduri externe rambursabile şi nerambursabile în cadrul Mecanismului de redresare şi rezilienţă",

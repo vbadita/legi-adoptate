@@ -6,7 +6,11 @@
   "day": "2026-06-26",
   "number": "108/2026"
  },
- "monitor": null,
+ "monitor": {
+  "day": "2026-06-26",
+  "number": "528/2026",
+  "verified": false
+ },
  "number": "PL-x nr. 33/2026",
  "promulgation": null,
  "rounds": [
@@ -123,7 +127,7 @@
   {
    "day": "2026-06-26",
    "kind": "sent_to_president",
-   "text": "trimitere la Presedintele României pentru promulgare promulgata prin Decret nr. 347/2026 devine Legea nr.108/2026 CD"
+   "text": "trimitere la Presedintele României pentru promulgare promulgata prin Decret nr. 347/2026 devine Legea nr. 108/2026 CD"
   },
   {
    "day": "2026-11-05",

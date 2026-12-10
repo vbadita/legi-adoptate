@@ -1,8 +1,27 @@
 {
- "generated_at": "2026-12-09T18:40:06+00:00",
+ "attempts": 1,
+ "checked_against_text": false,
+ "explanation": {
+  "ce_se_schimba": [
+   {
+    "citat": "inspectorii de muncă pot comunica angajatorului că efectuează controlul ca urmare a unei sesizări, respectând obligația de a proteja identitatea persoanei care a formulat sesizarea, în cazul existenței acordului prealabil al acesteia.",
+    "text": "În cazul sesizărilor privind hărțuirea la locul de muncă, inspectorii de muncă pot spune angajatorului că fac un control din acest motiv, dacă persoana care a semnalat fapta este de acord și i se protejează identitatea."
+   }
+  ],
+  "cine_este_afectat": [
+   "Inspectorii de muncă",
+   "Angajatorii",
+   "Salariații care semnalează fapte de hărțuire"
+  ],
+  "de_cand": null,
+  "pe_scurt": "Legea permite inspectorilor de muncă să informeze angajatorul că fac un control în urma unei sesizări de hărțuire, dacă victima este de acord și identitatea îi este protejată.",
+  "tip": "modificarea unor legi",
+  "titlu_simplu": "Controlul Inspecției Muncii în cazuri de hărțuire"
+ },
+ "generated_at": "2026-12-10T18:38:19+00:00",
  "idp": 22989,
+ "model": "gemini-3.5-flash-lite",
  "prompt_version": 5,
- "reason": "unexpected gemini response",
  "round": 1,
  "scanned": true,
  "source": {
@@ -10,6 +29,5 @@
   "sha256": "cb25f5f5232b473aa1efad0ee4e1231547f6041ac8c7820688176a9013c32004",
   "url": "https://www.senat.ro/legis/PDF/2025/25L609FS.PDF"
  },
- "status": "rejected",
- "tries": 1
+ "status": "ok"
 }

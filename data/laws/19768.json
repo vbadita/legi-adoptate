@@ -6,7 +6,11 @@
   "day": "2026-06-26",
   "number": "107/2026"
  },
- "monitor": null,
+ "monitor": {
+  "day": "2026-06-26",
+  "number": "528/2026",
+  "verified": false
+ },
  "number": "PL-x nr. 28/2022",
  "promulgation": null,
  "rounds": [
@@ -86,7 +90,7 @@
   {
    "day": "2026-06-26",
    "kind": "sent_to_president",
-   "text": "trimitere la Presedintele României pentru promulgare promulgata prin Decret nr. 346/2026 devine Legea nr.107/2026"
+   "text": "trimitere la Presedintele României pentru promulgare promulgata prin Decret nr. 346/2026 devine Legea nr. 107/2026"
   }
  ],
  "title": "Proiect de Lege privind aprobarea Ordonanţei de urgenţă a Guvernului nr.139/2021 pentru modificarea Ordonanţei de urgenţă a Guvernului nr.42/2019 privind stabilirea unor măsuri financiare pentru susţinerea desfăşurării Programului cultural naţional ",
