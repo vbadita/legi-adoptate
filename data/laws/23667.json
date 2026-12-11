@@ -2,10 +2,16 @@
  "character": "organic",
  "decisional_chamber": "Camera Deputaților",
  "idp": 23667,
- "law": null,
+ "law": {
+  "day": "2026-12-11",
+  "number": "224/2026"
+ },
  "monitor": null,
  "number": "Pl-x nr. 755/2026",
- "promulgation": null,
+ "promulgation": {
+  "day": "2026-12-10",
+  "decree": "936/2026"
+ },
  "rounds": [
   {
    "adopted_on": "2026-11-25",
@@ -86,6 +92,16 @@
    "day": "2026-11-27",
    "kind": "sent_to_president",
    "text": "trimitere la Presedintele României pentru promulgare"
+  },
+  {
+   "day": "2026-12-10",
+   "kind": "promulgated",
+   "text": "promulgata prin Decret nr. 936/2026"
+  },
+  {
+   "day": "2026-12-11",
+   "kind": "other",
+   "text": "devine Legea nr.224/2026"
   }
  ],
  "title": "Propunere legislativă pentru modificarea unor dispoziţii din Legea nr.161/2003 privind unele măsuri pentru asigurarea transparenţei în exercitarea demnităţilor publice, a funcţiilor publice şi în mediul de afaceri, prevenirea şi sancţionarea corupţiei",
