@@ -1,0 +1,50 @@
+{
+ "attempts": 1,
+ "checked_against_text": true,
+ "explanation": {
+  "ce_se_schimba": [
+   {
+    "citat": "36. instrumente financiare derivate pe mărfuri - instrumente financiare derivate astfel cum sunt definite la art. 2 alin. (1) pct. 30 din Regulamentul (UE) nr. 600/2014... 47. operator independent - firmă de investiții care, în mod organizat, frecvent și sistematic, efectuează tranzacții pe cont propriu...",
+    "text": "Se modifică definițiile pentru instrumentele financiare derivate pe mărfuri și pentru operatorul independent."
+   },
+   {
+    "citat": "Dispozițiile alin. (1) nu se aplică în cazul: a) opțiunii binare pentru care suma mai mică dintre cele două sume fixe determinate în prealabil este cel puțin egală cu plata totală efectuată de clientul de retail...",
+    "text": "Se stabilesc noi reguli privind excepțiile de la interzicerea anumitor opțiuni binare pentru clienții de retail."
+   },
+   {
+    "citat": "dispune de mecanisme prin care să se asigure că îndeplinește standardele de calitate a datelor prevăzute la articolul 22b din Regulamentul (UE) nr. 600/2014",
+    "text": "Operatorii de piață și alte entități trebuie să se asigure că îndeplinesc standardele de calitate a datelor și regulile tehnice pentru piețe."
+   },
+   {
+    "citat": "Începând cu data de 10 ianuarie 2030, atunci când publică orice informație prevăzută la art. 108 alin. (2) lit. c), d) și f) și la art. 136 alin. (3), S.S.I.F., operatorii de piață sau emitenții transmit concomitent informațiile respective către A.S.F...",
+    "text": "Se instituie obligația ca anumite informații financiare să fie transmise către A.S.F., BNR sau ESMA și publicate prin punctul unic de acces european (ESAP) începând cu 10 ianuarie 2030."
+   },
+   {
+    "citat": "A.S.F. se asigură că orice informație publicată în temeiul prezentului articol este menținută pe site-ul său de internet pentru o perioadă de cel puțin 5 ani de la data publicării.",
+    "text": "Autoritatea de Supraveghere Financiară va păstra informațiile publicate pe site-ul său pentru o perioadă de cel puțin 5 ani."
+   }
+  ],
+  "cine_este_afectat": [
+   "Societățile de Servicii de Investiții Financiare (S.S.I.F.)",
+   "Instituțiile de credit",
+   "Operatorii de piață",
+   "Autoritatea de Supraveghere Financiară (A.S.F.) și Banca Națională a României (BNR)"
+  ],
+  "de_cand": "Legea intră în vigoare la 3 zile de la publicare, cu excepția anumitor prevederilor care se aplică la 10 zile sau începând cu data de 10 ianuarie 2030.",
+  "pe_scurt": "Această lege aduce modificări regulilor privind piețele de instrumente financiare, introducând noi cerințe de raportare, obligații pentru operatori și instituții, precum și alinierea la punctele de acces european la informații financiare.",
+  "tip": "modificarea unor legi",
+  "titlu_simplu": "Modificarea Legii privind piețele de instrumente financiare"
+ },
+ "generated_at": "2026-12-14T18:38:29+00:00",
+ "idp": 23176,
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": 5,
+ "round": 1,
+ "scanned": false,
+ "source": {
+  "label": "camera: forma pentru promulgare",
+  "sha256": "7f9e924bee990f66eea912a3f53c7be182096f33bccbff0b0052f203919658f0",
+  "url": "https://www.cdep.ro/ords/pls/proiecte/docs?2026/pl290_pr290_26_(1).pdf"
+ },
+ "status": "ok"
+}

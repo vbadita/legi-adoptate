@@ -10,7 +10,7 @@
   {
    "adopted_on": "2026-12-09",
    "chamber": "Camera Deputaților",
-   "confirmed": false,
+   "confirmed": true,
    "public_vote": {
     "abtineri": 84,
     "chamber": "Camera Deputaților",
@@ -45,7 +45,7 @@
   "number": "L170/2023",
   "url": "https://senat.ro/legis/lista.aspx?nr_cls=L170&an_cls=2023#ListaDocumente"
  },
- "text_pdf": null,
+ "text_pdf": "https://www.cdep.ro/ords/pls/proiecte/docs?2023/pl352_pr352_23_(1).pdf",
  "timeline": [
   {
    "day": "2023-02-15",
@@ -105,7 +105,12 @@
   {
    "day": "2026-12-09",
    "kind": "adopted",
-   "text": "adoptat de Camera Deputatilor rezultat vot pentru=156, contra=0, abtineri=84, nu au votat=4"
+   "text": "adoptat de Camera Deputatilor rezultat vot pentru=156, contra=0, abtineri=84, nu au votat=4 Forma adoptată de Cameră Forma pentru promulgare PA"
+  },
+  {
+   "day": "2026-12-14",
+   "kind": "deposited",
+   "text": "depunere la Secretarul general pentru exercitarea dreptului de sesizare asupra constitutionalitatii legii"
   }
  ],
  "title": "Proiect de Lege pentru modificarea Legii nr.227/2015 privind Codul fiscal",

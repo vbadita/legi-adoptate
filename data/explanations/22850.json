@@ -1,0 +1,15 @@
+{
+ "generated_at": "2026-12-14T18:38:12+00:00",
+ "idp": 22850,
+ "prompt_version": 5,
+ "reason": "rejected after 2 attempts: ['punctul 1: citat prea fragmentat']",
+ "round": 1,
+ "scanned": false,
+ "source": {
+  "label": "camera: forma pentru promulgare",
+  "sha256": "c996273f7e066389a59d1116443689c40b9a9ea2bcf9b0d8c433312e365c183d",
+  "url": "https://www.cdep.ro/ords/pls/proiecte/docs?2025/pl555_pr555_25.pdf"
+ },
+ "status": "rejected",
+ "tries": 1
+}

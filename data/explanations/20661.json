@@ -1,40 +1,39 @@
 {
- "attempts": 1,
- "checked_against_text": false,
+ "attempts": 2,
+ "checked_against_text": true,
  "explanation": {
   "ce_se_schimba": [
    {
-    "citat": "La articolul 146, alineatele (5^6)-(5^9) se abrogă.",
-    "text": "Se abrogă alineatele (5^6)-(5^9) ale articolului 146."
+    "citat": "La articolul 146, alineatele (5^6) - (5^9) se abrogă.",
+    "text": "Se abrogă alineatele (5^6) - (5^9) de la articolul 146."
    },
    {
     "citat": "Contribuția se plătește până la data de 25 a lunii următoare celei pentru care se plătesc veniturile.",
     "text": "Contribuția de asigurări sociale se plătește până la data de 25 a lunii următoare celei pentru care se plătesc veniturile."
    },
    {
-    "citat": "Prevederile art. 154 alin. (1) lit. r) și s) se aplică în mod corespunzător.",
-    "text": "Prevederile art. 154 alin. (1) lit. r) și s) se aplică în mod corespunzător."
+    "citat": "La articolul 168, alineatul (6^1) se abrogă.",
+    "text": "Se abrogă alineatul (6^1) de la articolul 168."
    }
   ],
   "cine_este_afectat": [
-   "Contribuabili",
-   "Persoane care obțin venituri supuse contribuțiilor de asigurări sociale"
+   "Persoanele care datorează contribuția de asigurări sociale"
   ],
-  "de_cand": null,
-  "pe_scurt": "Legea modifică modul în care se calculează și se plătesc anumite contribuții sociale obligatorii prevăzute în Codul fiscal.",
+  "de_cand": "1 ianuarie 2027",
+  "pe_scurt": "Legea aduce modificări Codului fiscal prin abrogarea unor alineate referitoare la contribuții și stabilirea termenului de plată a contribuției de asigurări sociale.",
   "tip": "modificarea unor legi",
   "titlu_simplu": "Modificarea Codului fiscal privind contribuțiile"
  },
- "generated_at": "2026-12-09T18:39:23+00:00",
+ "generated_at": "2026-12-14T18:37:53+00:00",
  "idp": 20661,
  "model": "gemini-3.5-flash-lite",
  "prompt_version": 5,
  "round": 1,
- "scanned": true,
+ "scanned": false,
  "source": {
-  "label": "senat: forma adoptată",
-  "sha256": "37c300c374f0592fbc3ad528dfd5269f4c61a143dc066f603745aa7b5124684c",
-  "url": "https://www.senat.ro/legis/PDF/2023/23L170FS.PDF"
+  "label": "camera: forma pentru promulgare",
+  "sha256": "42bcbd30c87542da01b0c75c8f4d55459931c85b01b906288428655bf1ea005b",
+  "url": "https://www.cdep.ro/ords/pls/proiecte/docs?2023/pl352_pr352_23_(1).pdf"
  },
  "status": "ok"
 }

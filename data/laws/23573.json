@@ -1,16 +1,16 @@
 {
  "character": "ordinar",
- "decisional_chamber": null,
+ "decisional_chamber": "Camera Deputaților",
  "idp": 23573,
  "law": null,
  "monitor": null,
- "number": "PL nr. 646/2026",
+ "number": "PL-x nr. 646/2026",
  "promulgation": null,
  "rounds": [
   {
    "adopted_on": "2026-12-09",
    "chamber": "Camera Deputaților",
-   "confirmed": false,
+   "confirmed": true,
    "public_vote": {
     "abtineri": 0,
     "chamber": "Camera Deputaților",
@@ -45,7 +45,7 @@
   "number": "L517/2026",
   "url": "https://senat.ro/legis/lista.aspx?nr_cls=L517&an_cls=2026#ListaDocumente"
  },
- "text_pdf": null,
+ "text_pdf": "https://www.cdep.ro/ords/pls/proiecte/docs?2026/pl646_pr646_26.pdf",
  "timeline": [
   {
    "day": "2026-09-30",
@@ -80,7 +80,12 @@
   {
    "day": "2026-12-09",
    "kind": "adopted",
-   "text": "adoptat de Camera Deputatilor rezultat vot pentru=240, contra=0, abtineri=0, nu au votat=4"
+   "text": "adoptat de Camera Deputatilor rezultat vot pentru=240, contra=0, abtineri=0, nu au votat=4 Forma adoptată de Cameră Forma pentru promulgare PA"
+  },
+  {
+   "day": "2026-12-14",
+   "kind": "deposited",
+   "text": "depunere la Secretarul general pentru exercitarea dreptului de sesizare asupra constitutionalitatii legii"
   }
  ],
  "title": "Proiect de Lege pentru modificarea şi completarea Legii nr.209/2019 privind serviciile de plată şi pentru modificarea unor acte normative",

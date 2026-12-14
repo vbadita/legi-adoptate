@@ -10,7 +10,7 @@
   {
    "adopted_on": "2026-12-09",
    "chamber": "Camera Deputaților",
-   "confirmed": false,
+   "confirmed": true,
    "public_vote": {
     "abtineri": 6,
     "chamber": "Camera Deputaților",
@@ -45,7 +45,7 @@
   "number": "L135/02.03.2026",
   "url": "https://senat.ro/legis/lista.aspx?nr_cls=L135&an_cls=2026#ListaDocumente"
  },
- "text_pdf": null,
+ "text_pdf": "https://www.cdep.ro/ords/pls/proiecte/docs?2026/pl290_pr290_26_(1).pdf",
  "timeline": [
   {
    "day": "2026-03-30",
@@ -85,7 +85,12 @@
   {
    "day": "2026-12-09",
    "kind": "adopted",
-   "text": "adoptat de Camera Deputatilor rezultat vot pentru=237, contra=0, abtineri=6, nu au votat=1"
+   "text": "adoptat de Camera Deputatilor rezultat vot pentru=237, contra=0, abtineri=6, nu au votat=1 Forma adoptată de Cameră Forma pentru promulgare PA"
+  },
+  {
+   "day": "2026-12-14",
+   "kind": "deposited",
+   "text": "depunere la Secretarul general pentru exercitarea dreptului de sesizare asupra constitutionalitatii legii"
   }
  ],
  "title": "Proiect de Lege pentru modificarea şi completarea Legii nr.126/2018 privind pieţele de instrumente financiare",

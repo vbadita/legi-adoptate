@@ -1,33 +1,33 @@
 {
  "attempts": 1,
- "checked_against_text": false,
+ "checked_against_text": true,
  "explanation": {
   "ce_se_schimba": [
    {
-    "citat": "inspectorii de muncă pot comunica angajatorului că efectuează controlul ca urmare a unei sesizări, respectând obligația de a proteja identitatea persoanei care a formulat sesizarea, în cazul existenței acordului prealabil al acesteia.",
-    "text": "În cazul sesizărilor privind hărțuirea la locul de muncă, inspectorii de muncă pot spune angajatorului că fac un control din acest motiv, dacă persoana care a semnalat fapta este de acord și i se protejează identitatea."
+    "citat": "în cazul în care sunt sesizate fapte de hărțuire la locul de muncă, în scopul realizării verificărilor necesare constatării situației existente la locul de muncă al persoanei care semnalează că este victima unor asemenea fapte, inspectorii de muncă pot comunica angajatorului că efectuează controlul ca urmare a unei sesizări, respectând obligația de a proteja identitatea persoanei care a formulat sesizarea, în cazul existenței acordului prealabil al acesteia.",
+    "text": "Inspectorii de muncă pot spune angajatorului că fac un control în urma unei sesizări de hărțuire, dacă victima este de acord și identitatea acesteia este protejată."
    }
   ],
   "cine_este_afectat": [
    "Inspectorii de muncă",
    "Angajatorii",
-   "Salariații care semnalează fapte de hărțuire"
+   "Angajații care semnalează fapte de hărțuire"
   ],
   "de_cand": null,
-  "pe_scurt": "Legea permite inspectorilor de muncă să informeze angajatorul că fac un control în urma unei sesizări de hărțuire, dacă victima este de acord și identitatea îi este protejată.",
+  "pe_scurt": "Legea permite inspectorilor de muncă să informeze angajatorul că fac un control în urma unei sesizări de hărțuire la locul de muncă, cu condiția să aibă acordul persoanei care a făcut sesizarea și să îi protejeze identitatea.",
   "tip": "modificarea unor legi",
-  "titlu_simplu": "Controlul Inspecției Muncii în cazuri de hărțuire"
+  "titlu_simplu": "Controlul Inspecției Muncii în caz de hărțuire"
  },
- "generated_at": "2026-12-10T18:38:19+00:00",
+ "generated_at": "2026-12-14T18:38:24+00:00",
  "idp": 22989,
  "model": "gemini-3.5-flash-lite",
  "prompt_version": 5,
  "round": 1,
- "scanned": true,
+ "scanned": false,
  "source": {
-  "label": "senat: forma adoptată",
-  "sha256": "cb25f5f5232b473aa1efad0ee4e1231547f6041ac8c7820688176a9013c32004",
-  "url": "https://www.senat.ro/legis/PDF/2025/25L609FS.PDF"
+  "label": "camera: forma pentru promulgare",
+  "sha256": "c0aba92b30c5d21acee75d2039058d5544ba1ab047136595402991e4f30d5c73",
+  "url": "https://www.cdep.ro/ords/pls/proiecte/docs?2026/pl081_pr081_26_(1).pdf"
  },
  "status": "ok"
 }

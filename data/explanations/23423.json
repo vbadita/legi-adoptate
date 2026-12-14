@@ -1,0 +1,32 @@
+{
+ "attempts": 1,
+ "checked_against_text": false,
+ "explanation": {
+  "ce_se_schimba": [
+   {
+    "citat": "Se ratifică Acordul de parteneriat şi cooperare consolidat dintre Uniunea Europeană şi statele membre ale acesteia, pe de o parte, şi Republica Kârgâză, pe de altă parte, semnat la Bruxelles, la 25 iunie 2024.",
+    "text": "Se ratifică Acordul de parteneriat și cooperare consolidat semnat la Bruxelles la 25 iunie 2024."
+   }
+  ],
+  "cine_este_afectat": [
+   "Statul român",
+   "Instituțiile statului implicate în relațiile internaționale"
+  ],
+  "de_cand": null,
+  "pe_scurt": "Legea aprobă Acordul de parteneriat și cooperare consolidat între Uniunea Europeană, statele membre și Republica Kârgâză, semnat la Bruxelles la 25 iunie 2024.",
+  "tip": "ratificarea unui acord",
+  "titlu_simplu": "Ratificarea Acordului dintre UE și Republica Kârgâză"
+ },
+ "generated_at": "2026-12-14T18:38:49+00:00",
+ "idp": 23423,
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": 5,
+ "round": 1,
+ "scanned": true,
+ "source": {
+  "label": "senat: forma adoptată",
+  "sha256": "ac5a757b6623ceb7f3a09c5f087c533b90454c87d1a13dd3cb8760b326932a2c",
+  "url": "https://www.senat.ro/legis/PDF/2026/26L615FS.PDF"
+ },
+ "status": "ok"
+}

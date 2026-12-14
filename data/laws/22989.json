@@ -10,7 +10,7 @@
   {
    "adopted_on": "2026-12-09",
    "chamber": "Camera Deputaților",
-   "confirmed": false,
+   "confirmed": true,
    "public_vote": {
     "abtineri": 5,
     "chamber": "Camera Deputaților",
@@ -45,7 +45,7 @@
   "number": "L609/2025",
   "url": "https://senat.ro/legis/lista.aspx?nr_cls=L609&an_cls=2025#ListaDocumente"
  },
- "text_pdf": null,
+ "text_pdf": "https://www.cdep.ro/ords/pls/proiecte/docs?2026/pl081_pr081_26_(1).pdf",
  "timeline": [
   {
    "day": "2026-02-16",
@@ -90,7 +90,12 @@
   {
    "day": "2026-12-09",
    "kind": "adopted",
-   "text": "adoptat de Camera Deputatilor rezultat vot pentru=229, contra=0, abtineri=5, nu au votat=1"
+   "text": "adoptat de Camera Deputatilor rezultat vot pentru=229, contra=0, abtineri=5, nu au votat=1 Forma adoptată de Cameră Forma pentru promulgare PA"
+  },
+  {
+   "day": "2026-12-14",
+   "kind": "deposited",
+   "text": "depunere la Secretarul general pentru exercitarea dreptului de sesizare asupra constitutionalitatii legii"
   }
  ],
  "title": "Proiect de Lege privind completarea art.18 din Legea nr.108/1999 pentru înfiinţarea şi organizarea Inspecţiei Muncii",

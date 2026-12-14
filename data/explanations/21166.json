@@ -1,37 +1,46 @@
 {
  "attempts": 1,
- "checked_against_text": false,
+ "checked_against_text": true,
  "explanation": {
   "ce_se_schimba": [
    {
-    "citat": "sunt înregistrate potrivit Legii societăților nr. 31/1990, republicată, cu modificările și completările ulterioare, Legii cooperației agricole nr. 566/2004, cu modificările și completările ulterioare și Ordonanței Guvernului nr. 37/2005",
-    "text": "Se stabilesc formele de înregistrare pentru beneficiari, care trebuie să fie înregistrate conform Legii societăților nr. 31/1990, Legii cooperației agricole nr. 566/2004 sau Ordonanței Guvernului nr. 37/2005."
+    "citat": "ORDONANȚĂ DE URGENȚĂ pentru aprobarea Programului național de dezvoltare și susținere a industriei alimentare INVESTALIM aferent perioadei 2023-2027",
+    "text": "Perioada programului INVESTALIM se prelungește și devine 2023-2027."
    },
    {
-    "citat": "Coduri CAEN eligibile 1. 1011 - Prelucrarea și conservarea cărnii 2. 1012 - Prelucrarea și conservarea cărnii de pasăre 3. 1013 - Fabricarea produselor din carne ... 17. 1082 - Fabricarea produselor din cacao, a ciocolatei și a produselor zaharoase",
-    "text": "Se actualizează anexa care conține codurile CAEN eligibile pentru program, incluzând activități precum prelucrarea cărnului, a peștelemui, a cartofilor, fabricarea uleiurilor, a produselor lactate, a pâinii și a zahărului."
+    "citat": "Întreprinderea are obligația de a menține în stare de funcționare investiția inițială realizată, pentru o perioadă cuprinsă într-un interval de la 5 ani până la 10 ani de la data finalizării acesteia.",
+    "text": "Întreprinderile trebuie să mențină în stare de funcționare investiția realizată pentru o perioadă între 5 și 10 ani de la finalizare."
+   },
+   {
+    "citat": "Se pot emite acorduri pentru finanțare în baza prezentei scheme de la data intrării în vigoare a hotărârii Guvernului prevăzute la art. 25 până la data de 31 decembrie 2027...",
+    "text": "Acordurile pentru finanțare pot fi emise până la data de 31 decembrie 2027."
+   },
+   {
+    "citat": "Programul aprobat prin prezenta ordonanță de urgență este un program multianual, respectiv pentru perioada 2023-2027, și este gestionat de Ministerul Agriculturii și Dezvoltării Rurale.",
+    "text": "Programul este gestionat de Ministerul Agriculturii și Dezvoltării Rurale."
    }
   ],
   "cine_este_afectat": [
-   "Societățile comerciale din industria alimentară",
-   " Cooperativele agricole",
-   "Grupuri și organizații de producători"
+   "Societățile comerciale",
+   "Cooperațiile agricole",
+   "Grupurile și organizațiile de producători",
+   "Ministerul Agriculturii și Dezvoltării Rurale"
   ],
   "de_cand": null,
-  "pe_scurt": "Legea aprobă Ordonanța de urgență a Guvernului nr. 65/2023 privind Programul național de dezvoltare și susținere a industriei alimentare INVESTALIM 2023-2026, cu modificări referitoare la înregistrarea entităților eligibile și codurile CAEN.",
+  "pe_scurt": "Legea aprobă Ordonanța de urgență a Guvernului nr. 65/2023 privind Programul național de dezvoltare și susținere a industriei alimentare INVESTALIM, aducând modificări referitoare la perioada de derulare, care devine 2023-2027.",
   "tip": "aprobarea unei ordonanțe",
-  "titlu_simplu": "Programul INVESTALIM pentru industria alimentară"
+  "titlu_simplu": "Aprobarea și modificarea Programului INVESTALIM"
  },
- "generated_at": "2026-12-09T18:39:34+00:00",
+ "generated_at": "2026-12-14T18:38:07+00:00",
  "idp": 21166,
  "model": "gemini-3.5-flash-lite",
  "prompt_version": 5,
  "round": 1,
- "scanned": true,
+ "scanned": false,
  "source": {
-  "label": "senat: forma adoptată",
-  "sha256": "47d74a3751154c29ce09abbb562ae39bc86a4a54b6ecd027a533499ef9ab0a5e",
-  "url": "https://www.senat.ro/legis/PDF/2023/23L421FS.PDF"
+  "label": "camera: forma pentru promulgare",
+  "sha256": "48155ed90f0d8b8eb30e9dfe824863c24c6d88bf83acc06cd213f45a565023e5",
+  "url": "https://www.cdep.ro/ords/pls/proiecte/docs?2023/pl554_pr554_23.pdf"
  },
  "status": "ok"
 }
