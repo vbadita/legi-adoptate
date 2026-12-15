@@ -95,7 +95,12 @@
   {
    "day": "2026-11-21",
    "kind": "sent_to_president",
-   "text": "trimitere la Presedintele României pentru promulgare"
+   "text": "trimitere la Presedintele României pentru promulgare SE"
+  },
+  {
+   "day": "2026-12-14",
+   "kind": "reexamination_requested",
+   "text": "Presedintele României solicita reexaminarea;cererea de reexaminare este înaintata Senatului CERERE DE REEXAMINARE"
   }
  ],
  "title": "Proiect de Lege pentru modificarea şi completarea Legii nr.185/2016 privind unele măsuri necesare pentru implementarea proiectelor de importanţă naţională în domeniul gazelor naturale",
