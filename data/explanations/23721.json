@@ -1,0 +1,37 @@
+{
+ "attempts": 1,
+ "checked_against_text": true,
+ "explanation": {
+  "ce_se_schimba": [
+   {
+    "citat": "Guvernul este abilitat ca, de la data intrării în vigoare a prezentei legi, dar nu înainte de încheierea celei de-a doua sesiuni ordinare a anului 2026, și până la reluarea lucrărilor Parlamentului în prima sesiune ordinară a anului 2027, să emită ordonanțe în domenii care nu fac obiectul legilor organice",
+    "text": "Guvernul primește dreptul să emită ordonanțe în domenii care nu fac obiectul legilor organice, începând de la intrarea în vigoare a legii, dar nu înainte de finalul celei de-a doua sesiuni ordinare din 2026 și până la reluarea lucrărilor Parlamentului în prima sesiune din 2027."
+   },
+   {
+    "citat": "ordonanțele emise de Guvern în temeiul art. 1 vor fi înaintate spre aprobare Parlamentului, potrivit procedurii legislative, până la reluarea lucrărilor Parlamentului în prima sesiune ordinară a anului 2027. Nerespectarea termenului atrage încetarea efectelor ordonanței.",
+    "text": "Ordonanțele emise de Guvern trebuie trimise Parlamentului spre aprobare până la reluarea lucrărilor în prima sesiune ordinară a anului 2027, altfel își încetează efectele."
+   }
+  ],
+  "cine_este_afectat": [
+   "Guvernul României",
+   "Parlamentul României",
+   "Instituțiile publice din diverse domenii vizate"
+  ],
+  "de_cand": null,
+  "pe_scurt": "Parlamentul dă dreptul Guvernului să emită ordonanțe în diverse domenii, cum ar fi finanțe, sănătate, agricultură sau transporturi, în perioada dintre sesiunile parlamentare de la sfârșitul anului 2026 și începutul anului 2027.",
+  "tip": "lege nouă",
+  "titlu_simplu": "Abilitarea Guvernului de a emite ordonanțe"
+ },
+ "generated_at": "2026-12-16T18:38:39+00:00",
+ "idp": 23721,
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": 5,
+ "round": 1,
+ "scanned": false,
+ "source": {
+  "label": "camera: forma pentru promulgare",
+  "sha256": "2863e0eadc0f858ff269c55ff6777b797348d217bb82c8717724e6e7c9f2c6c0",
+  "url": "https://www.cdep.ro/ords/pls/proiecte/docs?2026/pl792_pr792_26.pdf"
+ },
+ "status": "ok"
+}

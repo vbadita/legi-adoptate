@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T18:38:15+00:00",
+ "generated_at": "2026-12-16T18:38:45+00:00",
  "idp": 22850,
  "prompt_version": 5,
  "reason": "gemini http 503",
@@ -11,5 +11,5 @@
   "url": "https://www.cdep.ro/ords/pls/proiecte/docs?2025/pl555_pr555_25.pdf"
  },
  "status": "rejected",
- "tries": 2
+ "tries": 3
 }

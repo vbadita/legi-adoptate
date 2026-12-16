@@ -1,0 +1,78 @@
+{
+ "character": "ordinar",
+ "decisional_chamber": "Camera Deputaților",
+ "idp": 23721,
+ "law": null,
+ "monitor": null,
+ "number": "PL-x nr. 792/2026",
+ "promulgation": null,
+ "rounds": [
+  {
+   "adopted_on": "2026-12-16",
+   "chamber": "Camera Deputaților",
+   "confirmed": true,
+   "public_vote": {
+    "abtineri": 20,
+    "chamber": "Camera Deputaților",
+    "contra": 66,
+    "day": "2026-12-16",
+    "nu_au_votat": null,
+    "pentru": 168
+   },
+   "round": 1,
+   "steps": [
+    {
+     "chamber": "Senat",
+     "day": "2026-12-09",
+     "kind": "adopted",
+     "vote": null
+    },
+    {
+     "chamber": "Camera Deputaților",
+     "day": "2026-12-16",
+     "kind": "adopted",
+     "vote": {
+      "abtineri": 20,
+      "contra": 66,
+      "nu_au_votat": null,
+      "pentru": 168
+     }
+    }
+   ]
+  }
+ ],
+ "senate": {
+  "number": "L660/2026",
+  "url": "https://senat.ro/legis/lista.aspx?nr_cls=L660&an_cls=2026#ListaDocumente"
+ },
+ "text_pdf": "https://www.cdep.ro/ords/pls/proiecte/docs?2026/pl792_pr792_26.pdf",
+ "timeline": [
+  {
+   "day": "2026-12-09",
+   "kind": "adopted",
+   "text": "adoptat de Senat adoptare cu respectarea prevederilor art.76 alin.(2) din Constitutia României Forma adoptată de Senat CD"
+  },
+  {
+   "day": "2026-12-14",
+   "kind": "other",
+   "text": "prezentare în Biroul Permanent al Camerei Deputatilor a fost aprobată procedura de urgenţă solicitată Adresa Senatului Adresa Guvernului înregistrat la Camera Deputatilor pentru dezbatere trimis pentru raport la: Comisia juridică, de disciplină şi imunităţi termen depunere amendamente: 15.12.2026 termen depunere raport: 16.12.2026 înscris pe ordinea de zi a plenului Camerei Deputatilor (sub rezerva depunerii raportului) pentru şedinţele Camerei Deputaţilor din zilele de 14 şi 16 decembrie 2026"
+  },
+  {
+   "day": "2026-12-15",
+   "kind": "other",
+   "text": "primire raport favorabil (70 amend. admise, 2 amend. respinse) de la: Comisia juridică, de disciplină şi imunităţi face parte din categoria legilor ordinare"
+  },
+  {
+   "day": "2026-12-16",
+   "kind": "adopted",
+   "text": "adoptat de Camera Deputatilor rezultat vot pentru=168, contra=66, abtineri=20 Forma adoptată de Cameră Forma pentru promulgare PA"
+  },
+  {
+   "day": "2026-12-16",
+   "kind": "deposited",
+   "text": "depunere la Secretarul general pentru exercitarea dreptului de sesizare asupra constitutionalitatii legii"
+  }
+ ],
+ "title": "Proiect de Lege privind abilitarea Guvernului de a emite ordonanţe",
+ "url": "https://www.cdep.ro/ords/pls/proiecte/upl_pck2015.proiect?cam=2&idp=23721"
+}

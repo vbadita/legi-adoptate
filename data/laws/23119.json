@@ -39,6 +39,39 @@
      }
     }
    ]
+  },
+  {
+   "adopted_on": "2026-12-16",
+   "chamber": "Camera Deputaților",
+   "confirmed": false,
+   "public_vote": {
+    "abtineri": 0,
+    "chamber": "Camera Deputaților",
+    "contra": 1,
+    "day": "2026-12-16",
+    "nu_au_votat": null,
+    "pentru": 281
+   },
+   "round": 2,
+   "steps": [
+    {
+     "chamber": "Senat",
+     "day": "2026-11-02",
+     "kind": "adopted",
+     "vote": null
+    },
+    {
+     "chamber": "Camera Deputaților",
+     "day": "2026-12-16",
+     "kind": "adopted",
+     "vote": {
+      "abtineri": 0,
+      "contra": 1,
+      "nu_au_votat": null,
+      "pentru": 281
+     }
+    }
+   ]
   }
  ],
  "senate": {
@@ -136,6 +169,16 @@
    "day": "2026-12-14",
    "kind": "other",
    "text": "înscris pe ordinea de zi a plenului Camerei Deputatilor (sub rezerva depunerii raportului) pentru şedinţele Camerei Deputaţilor din zilele de 14 şi 16 decembrie 2026"
+  },
+  {
+   "day": "2026-12-16",
+   "kind": "other",
+   "text": "primire raport favorabil (1 amend. admis) de la: Comisia juridică, de disciplină şi imunităţi Comisia pentru constituționalitate face parte din categoria legilor organice"
+  },
+  {
+   "day": "2026-12-16",
+   "kind": "adopted",
+   "text": "adoptat de Camera Deputatilor rezultat vot pentru=281, contra=1, abtineri=0"
   }
  ],
  "title": "Proiect de Lege pentru modificarea şi completarea Legii nr.135/2010 privind Codul de procedură penală",

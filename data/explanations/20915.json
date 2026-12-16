@@ -1,0 +1,34 @@
+{
+ "attempts": 2,
+ "checked_against_text": false,
+ "explanation": {
+  "ce_se_schimba": [
+   {
+    "citat": "b) pentru lumina albastră - autovehiculele aparţinând poliţiei, jandarmeriei, poliţiei de frontieră, poliţiei locale, Autorităţii Vamale Române, Agenţiei Naţionale de Administrare Fiscală, serviciului de ambulanţă sau medicină legală, protecţiei civile, serviciilor publice Salvamont şi Salvaspeo...",
+    "text": "Se actualizează lista instituțiilor ale căror autovehicule pot folosi lumina albastră în acțiuni de intervenție sau misiuni urgente."
+   }
+  ],
+  "cine_este_afectat": [
+   "Poliție și Jandarmerie",
+   "Servicii de ambulanță și medicină legală",
+   "Autoritatea Vamală Română și ANAF",
+   "Alte instituții cu atribuții de ordine și siguranță publică"
+  ],
+  "de_cand": null,
+  "pe_scurt": "Legea stabilește clar ce instituții și autorități au voie să folosească lumina albastră pe autovehicule, în timpul intervențiilor sau misiunilor urgente.",
+  "tip": "modificarea unor legi",
+  "titlu_simplu": "Modificarea regulilor privind lumina albastră la autovehicule"
+ },
+ "generated_at": "2026-12-16T18:37:50+00:00",
+ "idp": 20915,
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": 5,
+ "round": 1,
+ "scanned": true,
+ "source": {
+  "label": "senat: forma adoptată",
+  "sha256": "3f4945c199e1435002fc90223603eb7c6c00a54d5fab427ac7c144fae2f412aa",
+  "url": "https://www.senat.ro/legis/PDF/2023/23L387FS.PDF"
+ },
+ "status": "ok"
+}
