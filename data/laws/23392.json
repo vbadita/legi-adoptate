@@ -2,10 +2,16 @@
  "character": "ordinar",
  "decisional_chamber": "Camera Deputaților",
  "idp": 23392,
- "law": null,
+ "law": {
+  "day": "2026-12-17",
+  "number": "230/2026"
+ },
  "monitor": null,
  "number": "PL-x nr. 506/2026",
- "promulgation": null,
+ "promulgation": {
+  "day": "2026-12-16",
+  "decree": "950/2026"
+ },
  "rounds": [
   {
    "adopted_on": "2026-11-18",
@@ -45,7 +51,7 @@
   "number": "L314/2026",
   "url": "https://senat.ro/legis/lista.aspx?nr_cls=L314&an_cls=2026#ListaDocumente"
  },
- "text_pdf": "https://www.cdep.ro/ords/pls/proiecte/docs?2026/pl506_pr506_26.docx.pdf",
+ "text_pdf": "https://www.cdep.ro/ords/pls/proiecte/docs?pr506_26_rev.pdf",
  "timeline": [
   {
    "day": "2026-06-23",
@@ -95,7 +101,7 @@
   {
    "day": "2026-11-18",
    "kind": "adopted",
-   "text": "adoptat de Camera Deputatilor rezultat vot pentru=247, contra=0, abtineri=0 consultati stenograma sedintei Forma adoptată de Cameră Forma pentru promulgare PA"
+   "text": "adoptat de Camera Deputatilor titlu: Lege pentru completarea art. 35 din Ordonanţa de urgenţă a Guvernului nr. 195/2002 privind circulaţia pe drumurile publice rezultat vot pentru=247, contra=0, abtineri=0 consultati stenograma sedintei Forma adoptată de Cameră Forma pentru promulgare PA"
   },
   {
    "day": "2026-11-23",
@@ -106,6 +112,16 @@
    "day": "2026-11-28",
    "kind": "sent_to_president",
    "text": "trimitere la Presedintele României pentru promulgare"
+  },
+  {
+   "day": "2026-12-16",
+   "kind": "promulgated",
+   "text": "promulgata prin Decret nr. 950/2026"
+  },
+  {
+   "day": "2026-12-17",
+   "kind": "other",
+   "text": "devine Legea nr.230/2026"
   }
  ],
  "title": "Proiect de Lege pentru modificarea art.35 alin.(2) din Ordonanţa de urgenţă a Guvernului nr.195/2002 privind circulaţia pe drumurile publice",

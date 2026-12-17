@@ -4,29 +4,30 @@
  "explanation": {
   "ce_se_schimba": [
    {
-    "citat": "Programul național «Baschet pentru Mileniul 3» este un program național care constă într-un complex de activități necesare susținerii practicării și dezvoltării jocului de baschet din categoria copii și juniori ... desfășurat prin intermediul Federației Române de Baschet.",
-    "text": "Se instituie Programul național „Baschet pentru Mileniul 3” prin Federația Română de Baschet."
+    "citat": "Programul național «Baschet pentru Mileniul 3» este un program național care constă într-un complex de activități necesare susținerii practicării și dezvoltării jocului de baschet pentru categoriile copii și juniori, în vederea obținerii de noi performanțe sportive...",
+    "text": "Se instituie Programul național «Baschet pentru Mileniul 3», destinat susținerii practicării și dezvoltării jocului de baschet pentru categorii de copii și juniori."
    },
    {
-    "citat": "Programul național «Baschet pentru Mileniul 3» cuprinde următoarele subprograme: a) «Baschet - campion în școala mea»; b) «Să creștem sănătos», derulat în sistemul preșcolar și ciclul primar; c) «Descoperirea de talente. Viitorii performeri ai României»; d) Subprogramul național «Infrastructura sportivă didactică»; e) «Integrare socială prin baschet», pentru persoane cu nevoi speciale; f) «Baschet pentru toți în sistemul rural»; g) Subprogramul național pentru licențierea antrenorilor, instructorilor, cadrelor didactice prin dezvoltarea centrelor de baschet.",
-    "text": "Programul cuprinde subprograme pentru școli, preșcolari, descoperirea de talente, infrastructură, persoane cu nevoi speciale, mediu rural și formarea instructorilor."
+    "citat": "Programul național «Baschet pentru Mileniul 3» cuprinde următoarele subprograme: a) «Baschet - campion în școala mea»; b) «Să creștem sănătos», derulat în sistemul preșcolar și ciclul primar; c) «Descoperirea de talente. Viitorii performeri ai României»; d) Subprogramul național «Infrastructura sportivă didactică»; e) «Integrare socială prin baschet», pentru persoane cu nevoi speciale; f) «Baschet pentru toți în sistemul rural»; g) Subprogramul național pentru licențierea antrenorilor...",
+    "text": "Programul include șapte subprograme dedicate școlilor, preșcolarilor, descoperirii de talente, infrastructurii, persoanelor cu nevoi speciale, mediului rural și formării specialiștilor."
    },
    {
     "citat": "Finanțarea Programului național «Baschet pentru Mileniul 3» poate fi asigurată din fonduri prevăzute distinct în bugetul de stat, alocații bugetare, venituri proprii ale Agenției Naționale pentru Sport, în limita fondurilor aprobate, și din fonduri de la bugetele locale.",
-    "text": "Finanțarea programului se poate face din bugetul de stat, alocații, venituri ale Agenției Naționale pentru Sport și bugete locale."
+    "text": "Finanțarea programului se poate asigura din fonduri de la bugetul de stat, alocații bugetare, venituri proprii ale Agenției Naționale pentru Sport și din bugetele locale."
    }
   ],
   "cine_este_afectat": [
-   "Copii și juniori",
+   "Copii și juniori care practică baschetul",
    "Federația Română de Baschet",
-   "Instituții ale statului și autorități locale"
+   "Autorități publice centrale și locale",
+   "Preșcolari, elevi și cadre didactice"
   ],
   "de_cand": null,
-  "pe_scurt": "Legea introduce în legislație Programul Național „Baschet pentru Mileniul 3”, destinat susținerii și dezvoltării baschetului pentru copii și juniori.",
+  "pe_scurt": "Legea introduce Programul Național «Baschet pentru Mileniul 3» pentru susținerea baschetului la copii și juniori prin intermediul Federației Române de Baschet.",
   "tip": "modificarea unor legi",
   "titlu_simplu": "Programul Național Baschet pentru Mileniul 3"
  },
- "generated_at": "2026-11-23T18:37:49+00:00",
+ "generated_at": "2026-12-17T18:38:45+00:00",
  "idp": 22137,
  "model": "gemini-3.5-flash-lite",
  "prompt_version": 5,
@@ -34,8 +35,8 @@
  "scanned": false,
  "source": {
   "label": "camera: forma pentru promulgare",
-  "sha256": "dce470207cdc9962f7cdaf98e45f32ae998137ac2584801476265059af97cdbb",
-  "url": "https://www.cdep.ro/ords/pls/proiecte/docs?2024/pl656_pr656_24.docx.pdf"
+  "sha256": "98963338666cc48780e0217443631cf13f9754a49c319fb6b0b6449ae363cf4e",
+  "url": "https://www.cdep.ro/ords/pls/proiecte/docs?pr656_24_rev.pdf"
  },
  "status": "ok"
 }

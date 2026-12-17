@@ -2,10 +2,16 @@
  "character": "ordinar",
  "decisional_chamber": "Camera Deputaților",
  "idp": 23098,
- "law": null,
+ "law": {
+  "day": "2026-12-17",
+  "number": "227/2026"
+ },
  "monitor": null,
  "number": "PL-x nr. 202/2026",
- "promulgation": null,
+ "promulgation": {
+  "day": "2026-12-16",
+  "decree": "947/2026"
+ },
  "rounds": [
   {
    "adopted_on": "2026-11-18",
@@ -86,6 +92,16 @@
    "day": "2026-11-28",
    "kind": "sent_to_president",
    "text": "trimitere la Presedintele României pentru promulgare"
+  },
+  {
+   "day": "2026-12-16",
+   "kind": "promulgated",
+   "text": "promulgata prin Decret nr. 947/2026"
+  },
+  {
+   "day": "2026-12-17",
+   "kind": "other",
+   "text": "devine Legea nr.227/2026"
   }
  ],
  "title": "Proiect de Lege pentru aprobarea majorării capitalului deţinut de România la Banca pentru Comerţ şi Dezvoltare a Mării Negre în conformitate cu Rezoluţia nr.220 a Consiliului Guvernatorilor Băncii pentru Comerţ şi Dezvoltare a Mării Negre privind finalizarea alocării cotelor subscrise de statele membre şi încheierea celei de a doua majorări de capital a Băncii pentru Comerţ şi Dezvoltare a Mării Negre",

@@ -1,15 +1,36 @@
 {
- "generated_at": "2026-11-25T18:39:08+00:00",
+ "attempts": 1,
+ "checked_against_text": true,
+ "explanation": {
+  "ce_se_schimba": [
+   {
+    "citat": "obligația de prezentare a documentelor se consideră îndeplinită pentru documentul de identitate, permisul de conducere și documentul de înmatriculare, dacă acestea au fost emise de autoritățile statului român, cu obligativitatea prezentării unei copii a documentului de identitate, în format fizic sau electronic.",
+    "text": "Obligația de prezentare a documentelor se consideră îndeplinită pentru actul de identitate, permis și talon, dacă au fost emise de statul român, cu condiția prezentării unei copii a actului de identitate, fizic sau electronic."
+   },
+   {
+    "citat": "În termen de 90 de zile de la data intrării în vigoare a prezentei legi, Regulamentul de aplicare a Ordonanței de urgență a Guvernului nr. 195/2002 ... se actualizează în conformitate cu prevederile prevăzute de prezenta lege.",
+    "text": "Regulamentul de aplicare a ordonanței privind circulația pe drumurile publice se va actualiza în termen de 90 de zile de la intrarea în vigoare."
+   }
+  ],
+  "cine_este_afectat": [
+   "Șoferii care conduc pe drumurile publice din România",
+   "Autoritățile care verifică documentele în trafic"
+  ],
+  "de_cand": null,
+  "pe_scurt": "Legea stabilește că obligația de a prezenta documentul de identitate, permisul de conducere și documentul de înmatriculare emise de statul român se consideră îndeplinită dacă se prezintă și o copie a documentului de identitate, în format fizic sau electronic.",
+  "tip": "modificarea unor legi",
+  "titlu_simplu": "Prezentarea actelor la controlul rutier"
+ },
+ "generated_at": "2026-12-17T18:38:59+00:00",
  "idp": 23392,
+ "model": "gemini-3.5-flash-lite",
  "prompt_version": 5,
- "reason": "gemini http 503",
  "round": 1,
  "scanned": false,
  "source": {
   "label": "camera: forma pentru promulgare",
-  "sha256": "57a091747417f316f0751868119bc7742765058ed806ccaa3f5d7d8412397037",
-  "url": "https://www.cdep.ro/ords/pls/proiecte/docs?2026/pl506_pr506_26.docx.pdf"
+  "sha256": "a02cdcbfc308d33dc3ed8cec992aa8406556994dadad4ee6699e2c90d0285470",
+  "url": "https://www.cdep.ro/ords/pls/proiecte/docs?pr506_26_rev.pdf"
  },
- "status": "rejected",
- "tries": 3
+ "status": "ok"
 }

@@ -5,28 +5,27 @@
   "ce_se_schimba": [
    {
     "citat": "e) un membru independent ales de către ceilalți membri ai Colegiului de coordonare care se află în exercitarea mandatului la data alegerii membrului independent.",
-    "text": "Se schimbă modul de alegere a membrului independent din Colegiul de coordonare, acesta fiind ales de ceilalți membri aflați în exercitarea mandatului."
+    "text": "Un membru independent este ales de către ceilalți membri ai Colegiului de coordonare aflați în exercitarea mandatului."
    },
    {
-    "citat": "(4) Durata mandatului membrilor Colegiului de coordonare este de 5 ani, acesta putând fi reînnoit.",
-    "text": "Durata mandatului membrilor Colegiului de coordonare devine de 5 ani și poate fi reînnoit."
+    "citat": "Durata mandatului membrilor Colegiului de coordonare este de 5 ani, acesta putând fi reînnoit. Membrii Colegiului de coordonare au atribuțiile prevăzute în regulamentul Colegiului, aprobat de către acesta. Calitatea de membru al Colegiului de coordonare de către persoanele care fac parte din acesta nu atrage o stare de incompatibilitate ori de conflict de interese, în sensul legii.",
+    "text": "Durata mandatului membrilor Colegiului de coordonare devine de 5 ani, iar calitatea de membru nu atrage incompatibilitate sau conflict de interese."
    },
    {
-    "citat": "În situația în care una dintre entitățile prevăzute la alin. (1) nu desemnează, în termen de 30 de zile de la încetarea mandatului unui membru, niciun reprezentat în Colegiul de coordonare, acesta își poate desfășura activitatea, poate delibera și poate lua decizii în plen în componența rămasă...",
-    "text": "Dacă o entitate nu desemnează un reprezentant în termen de 30 de zile de la încetarea unui mandat, Colegiul poate funcționa și lua decizii în componența rămasă."
+    "citat": "În situația în care una dintre entitățile prevăzute la alin. (1) nu desemnează, în termen de 30 de zile de la încetarea mandatului unui membru, niciun reprezentant în Colegiul de coordonare, acesta își poate desfășura activitatea, poate delibera și poate lua decizii în plen în componența rămasă, în condițiile art. 23 alin. (1).",
+    "text": "Dacă o entitate nu desemnează un reprezentant în termen de 30 de zile de la încetarea unui mandat, Colegiul poate lucra și lua decizii în componența rămasă."
    }
   ],
   "cine_este_afectat": [
    "Membrii Colegiului de coordonare",
-   "Entitățile care desemnează reprezentanți în Colegiul de coordonare",
-   "Consumatorii și comercianții implicați în litigii"
+   "Entitățile implicate în soluționarea alternativă a litigiilor dintre consumatori și comercianți"
   ],
   "de_cand": null,
-  "pe_scurt": "Legea modifică modul de numire, durata mandatului și funcționarea Colegiului de coordonare din cadrul soluționării alternative a litigiilor dintre consumatori și comercianți.",
+  "pe_scurt": "Această lege aduce schimbări referitoare la modul de numire, durata mandatului de 5 ani și funcționarea Colegiului de coordonare din cadrul entităților de soluționare alternativă a litigiilor.",
   "tip": "modificarea unor legi",
-  "titlu_simplu": "Modificarea regulilor privind Colegiul de coordonare pentru litigiile dintre consumatori şi comercianţi"
+  "titlu_simplu": "Modificări privind Colegiul de coordonare pentru litigiile dintre consumatori și comercianți"
  },
- "generated_at": "2026-11-23T18:37:54+00:00",
+ "generated_at": "2026-12-17T18:38:52+00:00",
  "idp": 22659,
  "model": "gemini-3.5-flash-lite",
  "prompt_version": 5,
@@ -34,8 +33,8 @@
  "scanned": false,
  "source": {
   "label": "camera: forma pentru promulgare",
-  "sha256": "b2ac1a009d242a491f25154a3e0ac0c06e51363d58643421ec00640e1105a8f3",
-  "url": "https://www.cdep.ro/ords/pls/proiecte/docs?2025/pl398_pr398_25.docx.pdf"
+  "sha256": "194ce154bf3d57117981bd29f73808a2ada86ca62056315c31be4a393e3de64b",
+  "url": "https://www.cdep.ro/ords/pls/proiecte/docs?pr398_25_rev.pdf"
  },
  "status": "ok"
 }

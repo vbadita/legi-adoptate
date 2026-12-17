@@ -2,10 +2,16 @@
  "character": "ordinar",
  "decisional_chamber": "Camera Deputaților",
  "idp": 22137,
- "law": null,
+ "law": {
+  "day": "2026-12-17",
+  "number": "226/2026"
+ },
  "monitor": null,
  "number": "PL-x nr. 656/2024",
- "promulgation": null,
+ "promulgation": {
+  "day": "2026-12-16",
+  "decree": "946/2026"
+ },
  "rounds": [
   {
    "adopted_on": "2026-11-18",
@@ -45,7 +51,7 @@
   "number": "L588/2024",
   "url": "https://senat.ro/legis/lista.aspx?nr_cls=L588&an_cls=2024#ListaDocumente"
  },
- "text_pdf": "https://www.cdep.ro/ords/pls/proiecte/docs?2024/pl656_pr656_24.docx.pdf",
+ "text_pdf": "https://www.cdep.ro/ords/pls/proiecte/docs?pr656_24_rev.pdf",
  "timeline": [
   {
    "day": "2024-11-26",
@@ -91,6 +97,16 @@
    "day": "2026-11-28",
    "kind": "sent_to_president",
    "text": "trimitere la Presedintele României pentru promulgare"
+  },
+  {
+   "day": "2026-12-16",
+   "kind": "promulgated",
+   "text": "promulgata prin Decret nr. 946/2026"
+  },
+  {
+   "day": "2026-12-17",
+   "kind": "other",
+   "text": "devine Legea nr.226/2026"
   }
  ],
  "title": "Proiect de Lege pentru completarea Legii educaţiei fizice şi sportului nr.69/2000",
