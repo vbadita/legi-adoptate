@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T18:39:04+00:00",
+ "generated_at": "2026-12-18T18:37:27+00:00",
  "idp": 23498,
  "prompt_version": 5,
  "reason": "gemini http 503",
@@ -11,5 +11,5 @@
   "url": "https://www.cdep.ro/ords/pls/proiecte/docs?pr582_26_rev.pdf"
  },
  "status": "rejected",
- "tries": 1
+ "tries": 2
 }
