@@ -70,7 +70,7 @@ acestea solicită servicii cuprinse în pachetul de bază până la data depuner
 de către plătitorii de venituri din salarii și asimilate salariilor a declarației
 privind obligațiile de plată a contribuțiilor sociale, impozitului pe venit și
 evidența nominală a persoanelor asigurate, prevăzută la art. 147 alin. (1) din
-Legea nr. 227/2015 privind Codul fiscal.”
+Legea nr. 227/2015, cu modificările și completările ulterioare.”
 4. La articolul 231, litera h) se modifică și va avea următorul
 cuprins:
 „h) să comunice furnizorilor de servicii medicale datele de
@@ -116,7 +116,7 @@ pot fi utilizate în mod alternativ ca instrumente de autentificare în Platform
 informatică din asigurările de sănătate, precum și pentru dovedirea calității
 de asigurat/neasigurat și în procesul de validare a serviciilor
 medicale/medicamentelor/dispozitivelor medicale decontate din fond.
-(7) Normele tehnice de utilizare ale cărții electronice de identitate
+(7) Normele tehnice de utilizare a cărții electronice de identitate
 pentru scopurile prevăzute la art. 337 alin. (2) se aprobă prin ordin al
 ministrului afacerilor interne și al președintelui CNAS.”
 9. La articolul 342, alineatul (1) se modifică și va avea
