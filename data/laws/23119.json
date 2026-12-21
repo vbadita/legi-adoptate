@@ -43,7 +43,7 @@
   {
    "adopted_on": "2026-12-16",
    "chamber": "Camera Deputaților",
-   "confirmed": false,
+   "confirmed": true,
    "public_vote": {
     "abtineri": 0,
     "chamber": "Camera Deputaților",
@@ -78,7 +78,7 @@
   "number": "L620/22.12.2025",
   "url": "https://senat.ro/legis/lista.aspx?nr_cls=L620&an_cls=2025#ListaDocumente"
  },
- "text_pdf": "https://www.cdep.ro/ords/pls/proiecte/docs?2026/pl228_pr228_26.pdf",
+ "text_pdf": "https://www.cdep.ro/ords/pls/proiecte/docs?F500496350/pr228_26.pdf",
  "timeline": [
   {
    "day": "2026-03-16",
@@ -178,7 +178,12 @@
   {
    "day": "2026-12-16",
    "kind": "adopted",
-   "text": "adoptat de Camera Deputatilor rezultat vot pentru=281, contra=1, abtineri=0"
+   "text": "adoptat de Camera Deputatilor rezultat vot pentru=281, contra=1, abtineri=0 Forma adoptată de Cameră Forma pentru promulgare PA"
+  },
+  {
+   "day": "2026-12-21",
+   "kind": "deposited",
+   "text": "depunere la Secretarul general pentru exercitarea dreptului de sesizare asupra constitutionalitatii legii"
   }
  ],
  "title": "Proiect de Lege pentru modificarea şi completarea Legii nr.135/2010 privind Codul de procedură penală",

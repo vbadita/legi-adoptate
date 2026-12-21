@@ -1,0 +1,45 @@
+{
+ "attempts": 1,
+ "checked_against_text": true,
+ "explanation": {
+  "ce_se_schimba": [
+   {
+    "citat": "Serviciul de pază cu efective de jandarmi se efectuează contra cost, pe baza tarifelor stabilite prin hotărâre a Guvernului, la propunerea Ministerului Afacerilor Interne, potrivit legii.",
+    "text": "Serviciul de pază asigurat de jandarmi se face contra cost, pe baza unor tarife stabilite prin hotărâre a Guvernului."
+   },
+   {
+    "citat": "paza acestuia se asigură cu minimum doi agenți de pază, dintre care unul înarmat, în cadrul localităţii, şi de minimum doi înarmaţi, în afara acesteia.",
+    "text": "Pentru transporturile făcute cu autovehicule blindate care respectă cerințele tehnice, paza se asigură cu minimum doi agenți (unul înarmat) în localitate și minimum doi înarmați în afara acesteia."
+   },
+   {
+    "citat": "Pe durata staționării pentru preluarea sau predarea bunurilor și valorilor, securitatea autovehiculului blindat poate fi asigurată exclusiv prin sisteme de alarmare împotriva efracției, fără supraveghere umană directă...",
+    "text": "Când se staționează pentru preluarea sau predarea bunurilor și valorilor, securitatea autovehiculului blindat se poate asigura doar prin sisteme de alarmă, fără om, conform normelor."
+   },
+   {
+    "citat": "avizează conducătorii și personalul tehnic al societăților specializate sau retrage acest aviz când nu mai sunt îndeplinite condițiile prevăzute de lege;",
+    "text": "Autoritățile avizează conducătorii și personalul tehnic al societăților specializate sau le retrag avizul dacă nu mai îndeplinesc condițiile legale."
+   }
+  ],
+  "cine_este_afectat": [
+   "Jandarmeria Română",
+   "Societățile specializate de pază",
+   "Transportatorii de bunuri și valori"
+  ],
+  "de_cand": null,
+  "pe_scurt": "Legea aprobă Ordonanța de urgență a Guvernului nr. 37/2026 și aduce modificări legate de paza cu jandarmi, transportul de valori cu autovehicule blindate și avizarea conducerii societăților specializate.",
+  "tip": "aprobarea unei ordonanțe",
+  "titlu_simplu": "Aprobarea OUG nr. 37/2026 privind paza și protecția"
+ },
+ "generated_at": "2026-12-21T18:39:55+00:00",
+ "idp": 23316,
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": 5,
+ "round": 1,
+ "scanned": false,
+ "source": {
+  "label": "camera: forma pentru promulgare",
+  "sha256": "c5782faddf5eae54385bd2f7d63b2cf283d12006b00b2cc33be01623dce1a117",
+  "url": "https://www.cdep.ro/ords/pls/proiecte/docs?2026/pl444_pr444_26.pdf"
+ },
+ "status": "ok"
+}

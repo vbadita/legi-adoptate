@@ -10,7 +10,7 @@
   {
    "adopted_on": "2026-12-16",
    "chamber": "Camera Deputaților",
-   "confirmed": false,
+   "confirmed": true,
    "public_vote": {
     "abtineri": 3,
     "chamber": "Camera Deputaților",
@@ -45,7 +45,7 @@
   "number": "L382/2025",
   "url": "https://senat.ro/legis/lista.aspx?nr_cls=L382&an_cls=2025#ListaDocumente"
  },
- "text_pdf": null,
+ "text_pdf": "https://www.cdep.ro/ords/pls/proiecte/docs?2025/pl510_pr510_25.pdf",
  "timeline": [
   {
    "day": "2025-11-25",
@@ -75,7 +75,12 @@
   {
    "day": "2026-12-16",
    "kind": "adopted",
-   "text": "adoptat de Camera Deputatilor rezultat vot pentru=277, contra=0, abtineri=3"
+   "text": "adoptat de Camera Deputatilor rezultat vot pentru=277, contra=0, abtineri=3 Forma adoptată de Cameră Forma pentru promulgare PA"
+  },
+  {
+   "day": "2026-12-21",
+   "kind": "deposited",
+   "text": "depunere la Secretarul general pentru exercitarea dreptului de sesizare asupra constitutionalitatii legii"
   }
  ],
  "title": "Proiect de Lege pentru completarea Legii societăţilor nr.31/1990",

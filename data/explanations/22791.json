@@ -1,40 +1,15 @@
 {
- "attempts": 1,
- "checked_against_text": true,
- "explanation": {
-  "ce_se_schimba": [
-   {
-    "citat": "Dacă administratorul unei societă~i cu răspundere limitată, care are şi calitatea de asociat unic sau care de~ine majoritatea păr~ilor sociale a decedat, jar dezbaterea succesiunii nu se finalizează în termen de 30 de zile de la data decesului, once persoană cu vocaţie succesorală se poate adresa instanţei de judecată competentă în vederea numirii unui administrator temporar...",
-    "text": "Oricare persoană cu vocație succesorală se poate adresa instanței pentru numirea unui administrator temporar dacă dezbaterea succesiunii nu se finalizează în 30 de zile de la decesul administratorului care era și asociat unic sau deținea majoritatea părților sociale."
-   },
-   {
-    "citat": "Cererile formulate in temeiul alin.(1) se judecă potrivit dispoziţiilor art.997-1002 din Legea nr.134/2010 privind Codul de procedură civil , republicată, cu modificările şi completările ulterioare, care reglementează materia ordonan~ei preşedin~iale.",
-    "text": "Cererile de numire a administratorului temporar se judecă potrivit regulilor privind ordonanța președințială."
-   },
-   {
-    "citat": "Remuneraţia administratorului temporar se stabileşte de instanţă, ţinând cont de natura activităţii societăţii, de durata mandatului, de gradul de complexitate al activităţilor desfăşur.ate, de nivelul de implicare şi responsabilitate al administratorului... Remuneraţia se achită din patrimoniul societăţii.",
-    "text": "Remunerația administratorului temporar este plătită din patrimoniul societății și se stabilește de instanță pe baza mai multor criterii legate de activitatea firmei și a mandatului."
-   }
-  ],
-  "cine_este_afectat": [
-   "Persoanele cu vocație succesorală",
-   "Societățile cu răspundere limitată"
-  ],
-  "de_cand": null,
-  "pe_scurt": "Legea adaugă reguli pentru situația în care administratorul unei societăți cu răspundere limitată, care este și asociat unic sau are majoritatea părților sociale, decedează, iar moștenirea nu este dezbătută în termen de 30 de zile.",
-  "tip": "modificarea unor legi",
-  "titlu_simplu": "Administrator temporar pentru firme cu răspundere limitată în caz de deces"
- },
- "generated_at": "2026-12-16T18:38:00+00:00",
+ "generated_at": "2026-12-21T18:39:34+00:00",
  "idp": 22791,
- "model": "gemini-3.5-flash-lite",
  "prompt_version": 5,
+ "reason": "gemini http 503",
  "round": 1,
  "scanned": false,
  "source": {
-  "label": "senat: forma adoptată",
-  "sha256": "bbc83d026e5cae3f4f8f1df50d891b3961dbb0282d6bf2a2e96d878ed9c9cb87",
-  "url": "https://www.senat.ro/legis/PDF/2025/25L382FS.PDF"
+  "label": "camera: forma pentru promulgare",
+  "sha256": "9aa154023691aa42f67886895f8938b808275d99a78446a00cd97564a7a48841",
+  "url": "https://www.cdep.ro/ords/pls/proiecte/docs?2025/pl510_pr510_25.pdf"
  },
- "status": "ok"
+ "status": "rejected",
+ "tries": 1
 }

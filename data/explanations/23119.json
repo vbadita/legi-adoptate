@@ -1,50 +1,15 @@
 {
- "attempts": 2,
- "checked_against_text": true,
- "explanation": {
-  "ce_se_schimba": [
-   {
-    "citat": "Prevederile alin. (1) – (3) se aplică și în procedura camerei preliminare. Reunirea nu se poate dispune în contestația formulată împotriva încheierilor prevăzute la art. 346.",
-    "text": "Se introduc reguli privind aplicarea dispozițiilor de reunire a cauzelor în procedura camerei preliminare."
-   },
-   {
-    "citat": "În situația în care mai multe persoane vătămate care nu au interese contrarii sunt reprezentate prin avocat, comunicarea rechizitoriului se realizează la acest avocat.",
-    "text": "Se stabilesc reguli clare privind comunicarea rechizitoriului și traducerea actelor pentru persoanele care nu cunosc limba română."
-   },
-   {
-    "citat": "Dacă persoana vătămată este minor înregistrarea audierii acesteia prin mijloace tehnice audio-video este obligatorie în toate cazurile.",
-    "text": "Se introduce obligația ca audierea persoanelor vătămate minore să fie înregistrată audio-video."
-   },
-   {
-    "citat": "Durata procedurii în camera preliminară este de cel mult 60 de zile de la data înregistrării cauzei la instanță.",
-    "text": "Se stabilesc termene pentru durata procedurii în camera preliminară."
-   },
-   {
-    "citat": "În cazul în care fapta care formează obiectul plângerii este o infracțiune prevăzută de art. 188 – 223, 374 sau 378 – 380 din Codul penal, plângerea poate fi trimisă organului de urmărire penală prin poștă electronică sau mesagerie electronică",
-    "text": "Se reglementează posibilitatea depunerii plângerii penale prin poștă electronică sau mesagerie electronică pentru anumite infracțiuni."
-   }
-  ],
-  "cine_este_afectat": [
-   "Suspecți și inculpați",
-   "Persoane vătămate și victime ale infracțiunilor",
-   "Martori",
-   "Organe judiciare (procurori, judecători, organe de cercetare penală)"
-  ],
-  "de_cand": null,
-  "pe_scurt": "Legea aduce modificări Codului de procedură penală referitoare la competența instanțelor, drepturile victimelor și martorilor, procedura camerei preliminare și contestația privind durata procesului penal.",
-  "tip": "modificarea unor legi",
-  "titlu_simplu": "Modificarea Codului de procedură penală"
- },
- "generated_at": "2026-12-16T18:38:07+00:00",
+ "generated_at": "2026-12-21T18:39:39+00:00",
  "idp": 23119,
- "model": "gemini-3.5-flash-lite",
  "prompt_version": 5,
+ "reason": "gemini http 503",
  "round": 2,
  "scanned": false,
  "source": {
   "label": "camera: forma pentru promulgare",
-  "sha256": "9a7ecb874ae66115d58a90a7c7fc108da5ce63ca31a6cd0a4259c15f9430f9bf",
-  "url": "https://www.cdep.ro/ords/pls/proiecte/docs?2026/pl228_pr228_26.pdf"
+  "sha256": "c9e06d26d5c80708245d32598a48751ae37295e32c9cad43914b0f912e7ae419",
+  "url": "https://www.cdep.ro/ords/pls/proiecte/docs?F500496350/pr228_26.pdf"
  },
- "status": "ok"
+ "status": "rejected",
+ "tries": 1
 }

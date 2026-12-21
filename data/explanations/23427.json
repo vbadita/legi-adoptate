@@ -1,32 +1,46 @@
 {
  "attempts": 1,
- "checked_against_text": false,
+ "checked_against_text": true,
  "explanation": {
   "ce_se_schimba": [
    {
-    "citat": "Interdicţia prevăzută la art.2 se aplică până la data de 31 decembrie 2035.",
-    "text": "Interdicția prevăzută la art. 2 se va aplica până la data de 31 decembrie 2035."
+    "citat": "Interdicția prevăzută la art. 2 se aplică până la data de 31 decembrie 2035.",
+    "text": "Interdicția privind produsele și serviciile informatice se aplică până la data de 31 decembrie 2035."
+   },
+   {
+    "citat": "Ministerul Economiei, Digitalizării, Antreprenoriatului și Turismului, denumit în continuare MEDAT, este obligat să solicite puncte de vedere Ministerului Finanțelor, Serviciului Român de Informații și Serviciului de Informații Externe",
+    "text": "Ministerul Economiei, Digitalizării, Antreprenoriatului și Turismului trebuie să solicite puncte de vedere de la Ministerul Finanțelor, SRI și SIE înainte de a stabili limitele ordinului."
+   },
+   {
+    "citat": "MEDAT identifică produsele și serviciile prevăzute la alin. (1), la propunerea Autorității pentru Digitalizarea României, a Directoratului Național de Securitate Cibernetică, a Serviciului Român de Informații... și a Oficiului Registrului Național al Informațiilor Secrete de Stat.",
+    "text": "Produsele și serviciile interzise sunt identificate de MEDAT la propunerea mai multor autorități și servicii de la stat."
+   },
+   {
+    "citat": "Constatarea contravențiilor și aplicarea sancțiunilor se fac de către personal anume desemnat din cadrul MEDAT și al Autorității pentru Digitalizarea României, prin ordin al ministrului economiei, digitalizării, antreprenoriatului și turismului.",
+    "text": "Contravențiile sunt constatate și sancționate de personalul desemnat din cadrul MEDAT și al Autorității pentru Digitalizarea României."
    }
   ],
   "cine_este_afectat": [
-   "Autoritățile publice",
-   "Instituțiile publice"
+   "Autoritățile și instituțiile publice",
+   "Persoanele juridice de drept privat care gestionează informații clasificate",
+   "Ministerul Economiei, Digitalizării, Antreprenoriatului și Turismului",
+   "Instituțiile și serviciile cu atribuții în domeniul apărării, siguranței și digitalizării"
   ],
   "de_cand": null,
-  "pe_scurt": "Legea prelungește aplicarea unei interdicții referitoare la sistemele informatice ale autorităților și instituțiilor publice până la data de 31 decembrie 2035.",
+  "pe_scurt": "Legea prelungește interdicțiile privind produsele și serviciile informatice vizate până la data de 31 decembrie 2035 și modifică regulile privind aplicarea acestora pentru autorități și instituții.",
   "tip": "modificarea unor legi",
-  "titlu_simplu": "Prelungirea interdicției privind sistemele informatice publice"
+  "titlu_simplu": "Prelungirea interdicțiilor privind sistemele informatice"
  },
- "generated_at": "2026-12-16T18:38:37+00:00",
+ "generated_at": "2026-12-21T18:40:21+00:00",
  "idp": 23427,
  "model": "gemini-3.5-flash-lite",
  "prompt_version": 5,
  "round": 1,
- "scanned": true,
+ "scanned": false,
  "source": {
-  "label": "senat: forma adoptată",
-  "sha256": "0d9573fe1432bb8309a6b9619799b4273cacf307a1edaaa2b031ff3571d4b50c",
-  "url": "https://www.senat.ro/legis/PDF/2026/26L572FS.PDF"
+  "label": "camera: forma pentru promulgare",
+  "sha256": "3e9a5dfe726dd82d75e7c2388638a886d0ef2d27492bfb143d2c57be7a9389f9",
+  "url": "https://www.cdep.ro/ords/pls/proiecte/docs?2026/pl704_pr704_26_(1).pdf"
  },
  "status": "ok"
 }

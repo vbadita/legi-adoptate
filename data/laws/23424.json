@@ -10,7 +10,7 @@
   {
    "adopted_on": "2026-12-16",
    "chamber": "Camera Deputaților",
-   "confirmed": false,
+   "confirmed": true,
    "public_vote": {
     "abtineri": 1,
     "chamber": "Camera Deputaților",
@@ -45,7 +45,7 @@
   "number": "L571/2026",
   "url": "https://senat.ro/legis/lista.aspx?nr_cls=L571&an_cls=2026#ListaDocumente"
  },
- "text_pdf": null,
+ "text_pdf": "https://www.cdep.ro/ords/pls/proiecte/docs?2026/pl709_pr709_26.pdf",
  "timeline": [
   {
    "day": "2026-09-01",
@@ -80,7 +80,12 @@
   {
    "day": "2026-12-16",
    "kind": "adopted",
-   "text": "adoptat de Camera Deputatilor rezultat vot pentru=282, contra=0, abtineri=1"
+   "text": "adoptat de Camera Deputatilor rezultat vot pentru=282, contra=0, abtineri=1 Forma adoptată de Cameră Forma pentru promulgare PA"
+  },
+  {
+   "day": "2026-12-21",
+   "kind": "deposited",
+   "text": "depunere la Secretarul general pentru exercitarea dreptului de sesizare asupra constitutionalitatii legii"
   }
  ],
  "title": "Proiect de Lege pentru modificarea Ordonanţei Guvernului nr.14/2002 privind constituirea şi funcţionarea parcurilor ştiinţifice şi tehnologice",

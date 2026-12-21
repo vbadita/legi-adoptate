@@ -1,34 +1,32 @@
 {
  "attempts": 2,
- "checked_against_text": false,
+ "checked_against_text": true,
  "explanation": {
   "ce_se_schimba": [
    {
-    "citat": "b) pentru lumina albastră - autovehiculele aparţinând poliţiei, jandarmeriei, poliţiei de frontieră, poliţiei locale, Autorităţii Vamale Române, Agenţiei Naţionale de Administrare Fiscală, serviciului de ambulanţă sau medicină legală, protecţiei civile, serviciilor publice Salvamont şi Salvaspeo...",
-    "text": "Se actualizează lista instituțiilor ale căror autovehicule pot folosi lumina albastră în acțiuni de intervenție sau misiuni urgente."
+    "citat": "b) pentru lumina albastră – autovehiculele aparţinând poliţiei, jandarmeriei, poliţiei de frontieră, poliţiei locale, Autorităţii Vamale Române, Agenţiei Naţionale de Administrare Fiscală, serviciului de ambulanţă sau medicină legală, protecţiei civile, serviciilor publice Salvamont şi Salvaspeo...",
+    "text": "Se actualizează lista instituţiilor ale căror autovehicule pot folosi lumina albastră în misiuni de urgenţă."
    }
   ],
   "cine_este_afectat": [
-   "Poliție și Jandarmerie",
-   "Servicii de ambulanță și medicină legală",
-   "Autoritatea Vamală Română și ANAF",
-   "Alte instituții cu atribuții de ordine și siguranță publică"
+   "Instituțiile publice menționate în lege",
+   "Șoferii și participanții la trafic"
   ],
   "de_cand": null,
-  "pe_scurt": "Legea stabilește clar ce instituții și autorități au voie să folosească lumina albastră pe autovehicule, în timpul intervențiilor sau misiunilor urgente.",
+  "pe_scurt": "Legea stabilește clar ce instituții pot folosi lumina albastră pe autovehicule atunci când sunt în misiune sau acțiuni de urgență.",
   "tip": "modificarea unor legi",
   "titlu_simplu": "Modificarea regulilor privind lumina albastră la autovehicule"
  },
- "generated_at": "2026-12-16T18:37:50+00:00",
+ "generated_at": "2026-12-21T18:39:21+00:00",
  "idp": 20915,
  "model": "gemini-3.5-flash-lite",
  "prompt_version": 5,
  "round": 1,
- "scanned": true,
+ "scanned": false,
  "source": {
-  "label": "senat: forma adoptată",
-  "sha256": "3f4945c199e1435002fc90223603eb7c6c00a54d5fab427ac7c144fae2f412aa",
-  "url": "https://www.senat.ro/legis/PDF/2023/23L387FS.PDF"
+  "label": "camera: forma pentru promulgare",
+  "sha256": "93630882a6b54479afeb0561147103fccd8e37807fb7d70a998cef9b26f6618f",
+  "url": "https://www.cdep.ro/ords/pls/proiecte/docs?2023/pl567_pr567_23.pdf"
  },
  "status": "ok"
 }

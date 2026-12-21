@@ -10,7 +10,7 @@
   {
    "adopted_on": "2026-12-16",
    "chamber": "Camera Deputaților",
-   "confirmed": false,
+   "confirmed": true,
    "public_vote": {
     "abtineri": 9,
     "chamber": "Camera Deputaților",
@@ -45,7 +45,7 @@
   "number": "L306/11.05.2026",
   "url": "https://senat.ro/legis/lista.aspx?nr_cls=L306&an_cls=2026#ListaDocumente"
  },
- "text_pdf": null,
+ "text_pdf": "https://www.cdep.ro/ords/pls/proiecte/docs?2026/pl444_pr444_26.pdf",
  "timeline": [
   {
    "day": "2026-06-02",
@@ -85,7 +85,12 @@
   {
    "day": "2026-12-16",
    "kind": "adopted",
-   "text": "proiectul de lege pentru aprobarea ordonantei de urgenta adoptat de Camera Deputatilor rezultat vot pentru=207, contra=0, abtineri=9, nu au votat=57"
+   "text": "proiectul de lege pentru aprobarea ordonantei de urgenta adoptat de Camera Deputatilor rezultat vot pentru=207, contra=0, abtineri=9, nu au votat=57 Forma adoptată de Cameră Forma pentru promulgare PA"
+  },
+  {
+   "day": "2026-12-21",
+   "kind": "deposited",
+   "text": "depunere la Secretarul general pentru exercitarea dreptului de sesizare asupra constitutionalitatii legii"
   }
  ],
  "title": "Proiect de Lege privind aprobarea Ordonanţei de urgenţă a Guvernului nr.37/2026 pentru modificarea şi completarea Legii nr.333/2003 privind paza obiectivelor, bunurilor, valorilor şi protecţia persoanelor",

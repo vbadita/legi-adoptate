@@ -1,46 +1,50 @@
 {
  "attempts": 1,
- "checked_against_text": false,
+ "checked_against_text": true,
  "explanation": {
   "ce_se_schimba": [
    {
-    "citat": "Parcul ştiinţific şi tehnologic se constituie printr-un contract de asociere în participaţiune încheiat între una sau mai multe instituţii de învăţământ superior acreditate şi/sau unităţi de cercetare-dezvoltare, pe de o parte, şi regii autonome, companii naţionale... şi alte entităţi.",
-    "text": "Parcul științific și tehnologic se constituie printr-un contract de asociere în participațiune încheiat între instituții de învățământ superior, unități de cercetare-dezvoltare și alte entități."
+    "citat": "Parcul științific și tehnologic se constituie printr-un contract de asociere în participațiune încheiat între una sau mai multe instituții de învățământ superior acreditate și/sau unități de cercetare-dezvoltare, pe de o parte, și regii autonome, companii naționale, societăți reglementate de Legea societăților nr. 31/1990...",
+    "text": "Parcul științific și tehnologic se constituie printr-un contract de asociere în participațiune încheiat între instituții de învățământ superior sau unități de cercetare și diverși alți parteneri."
    },
    {
-    "citat": "Parcul ştiinţific şi tehnologic este administrat de o societate... desemnată de către asocierea în participaţiune, cu votul majorităţii, în cadrul actului de constituire",
-    "text": "Parcul este administrat de o societate desemnată de asocierea în participațiune cu votul majorității."
+    "citat": "Parcul științific și tehnologic este administrat de o societate reglementată de Legea nr. 31/1990... desemnată de către asocierea în participațiune, a cărei activitate principală este administrarea parcului științific și tehnologic, precum și orice alte activități necesare atingerii obiectivelor...",
+    "text": "Parcul este administrat de o societate desemnată de membrii asocierii cu votul majorității, a cărei activitate principală este administrarea parcului și care poate avea și activități secundare."
    },
    {
-    "citat": "societăţile... care... au calitatea de administrator al unui parc ştiinţific şi tehnologic... au obligaţia de a-şi actualiza obiectul de activitate în Registrul Comerţului.",
-    "text": "Administratorii existenți au obligația să își actualizeze obiectul de activitate în Registrul Comerțului în termenul prevăzut."
+    "citat": "face dovada că din asocierea în participațiune fac parte cel puțin o instituție de învățământ superior acreditată şi/sau o unitate de cercetare-dezvoltare;",
+    "text": "Pentru a obține autorizarea, o asociație trebuie să dovedească faptul că include cel puțin o instituție de învățământ superior acreditată sau o unitate de cercetare-dezvoltare."
    },
    {
-    "citat": "Actualizarea obiectului de activitate se notifică autorităţii competente în termen de 30 de zile de la înregistrarea acesteia.",
-    "text": "Actualizarea obiectului de activitate se notifică autorității competente în termen de 30 de zile de la înregistrare."
+    "citat": "au obligația de a-și actualiza obiectul de activitate înscris în Registrul Comerțului... Actualizarea obiectului de activitate se notifică autorității competente în termen de 30 de zile de la înregistrarea acesteia.",
+    "text": "Administratorii existenți care vor să desfășoare activități secundare trebuie să își actualizeze obiectul de activitate la Registrul Comerțului și să anunțe autoritatea competentă în termen de 30 de zile."
+   },
+   {
+    "citat": "Actualizarea obiectului de activitate prevăzută la alin. (1) nu afectează valabilitatea autorizației de funcționare a parcului științific şi tehnologic şi nu necesită reluarea procedurii de autorizare...",
+    "text": "Actualizarea obiectului de activitate nu afectează valabilitatea autorizației de funcționare a parcului și nu impune reluarea procedurii de autorizare."
    }
   ],
   "cine_este_afectat": [
    "Instituțiile de învățământ superior acreditate",
    "Unitățile de cercetare-dezvoltare",
    "Administratorii parcurilor științifice și tehnologice",
-   "Societățile și asocierile implicate în parcuri științifice și tehnologice"
+   "Autoritățile administrației publice locale și investitorii implicați"
   ],
   "de_cand": "la 30 de zile de la data publicării în Monitorul Oficial al României, Partea I",
-  "pe_scurt": "Legea aduce schimbări modului în care se constituie și se administrează parcurile științifice și tehnologice, stabilind reguli clare pentru asocieri și administratorii acestora.",
+  "pe_scurt": "Legea modifică regulile privind modul în care se formează și se administrează parcurile științifice și tehnologice, stabilind cine poate face parte din ele și cum se actualizează actele firmelor care le administrează.",
   "tip": "modificarea unor legi",
   "titlu_simplu": "Modificarea legii parcurilor științifice și tehnologice"
  },
- "generated_at": "2026-12-16T18:38:27+00:00",
+ "generated_at": "2026-12-21T18:40:00+00:00",
  "idp": 23424,
  "model": "gemini-3.5-flash-lite",
  "prompt_version": 5,
  "round": 1,
- "scanned": true,
+ "scanned": false,
  "source": {
-  "label": "senat: forma adoptată",
-  "sha256": "67722f95fe3ab0eb9dadc2b9cb5377ab480418e32af5fbe451f89670b66df242",
-  "url": "https://www.senat.ro/legis/PDF/2026/26L571FS.PDF"
+  "label": "camera: forma pentru promulgare",
+  "sha256": "e958cd693145584cd8fbab1b6affb1220c06134fa4f96c1ea324d4b98b3f43ac",
+  "url": "https://www.cdep.ro/ords/pls/proiecte/docs?2026/pl709_pr709_26.pdf"
  },
  "status": "ok"
 }

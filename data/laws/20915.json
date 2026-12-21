@@ -10,7 +10,7 @@
   {
    "adopted_on": "2026-12-16",
    "chamber": "Camera Deputaților",
-   "confirmed": false,
+   "confirmed": true,
    "public_vote": {
     "abtineri": 9,
     "chamber": "Camera Deputaților",
@@ -45,7 +45,7 @@
   "number": "L387/2023",
   "url": "https://senat.ro/legis/lista.aspx?nr_cls=L387&an_cls=2023#ListaDocumente"
  },
- "text_pdf": null,
+ "text_pdf": "https://www.cdep.ro/ords/pls/proiecte/docs?2023/pl567_pr567_23.pdf",
  "timeline": [
   {
    "day": "2023-05-08",
@@ -70,7 +70,7 @@
   {
    "day": "2023-10-18",
    "kind": "other",
-   "text": "primire aviz de la: Comisia parlamentară specială pentru controlul activităţii Serviciului de Informaţii Externe primire aviz de la: Comisia pentru drepturile omului, culte şi problemele minorităţilor naţionale"
+   "text": "primire aviz de la: Comisia pentru drepturile omului, culte şi problemele minorităţilor naţionale primire aviz de la: Comisia parlamentară specială pentru controlul activităţii Serviciului de Informaţii Externe"
   },
   {
    "day": "2026-11-18",
@@ -95,7 +95,12 @@
   {
    "day": "2026-12-16",
    "kind": "adopted",
-   "text": "adoptat de Camera Deputatilor rezultat vot pentru=169, contra=80, abtineri=9"
+   "text": "adoptat de Camera Deputatilor rezultat vot pentru=169, contra=80, abtineri=9 Forma adoptată de Cameră Forma pentru promulgare PA"
+  },
+  {
+   "day": "2026-12-21",
+   "kind": "deposited",
+   "text": "depunere la Secretarul general pentru exercitarea dreptului de sesizare asupra constitutionalitatii legii"
   }
  ],
  "title": "Proiect de Lege pentru modificarea art.32 alin.(2) lit.b) din Ordonanţa de urgenţă a Guvernului nr.195/2002 privind circulaţia pe drumurile publice",
