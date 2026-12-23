@@ -2,7 +2,10 @@
  "character": "organic",
  "decisional_chamber": "Camera Deputaților",
  "idp": 23452,
- "law": null,
+ "law": {
+  "day": "2026-12-23",
+  "number": "232/2026"
+ },
  "monitor": null,
  "number": "PL-x nr. 529/2026",
  "promulgation": null,
@@ -81,6 +84,16 @@
    "day": "2026-08-14",
    "kind": "sent_to_president",
    "text": "trimitere la Presedintele României pentru promulgare sesizare de neconstituţionalitate (formulată de parlamentari aparţinând Grupului parlamentar Alianţa pentru Unirea Românilor şi ai Grupului parlamentar S.O.S. România) SESIZARE DE NECONSTITUŢIONALITATE (Dosar nr.5287A/2026)"
+  },
+  {
+   "day": "2026-12-22",
+   "kind": "ccr_decision",
+   "text": "Curtea Constitutionala decide: D.C.C. nr.1052/2026 respinge obiectiunile de neconstitutionalitate DECIZIA CURŢII CONSTITUŢIONALE nr.1052 din 21 octombrie 2026 (Dosarul nr.5287A/2026) promulgata prin Decret nr. 957/2026"
+  },
+  {
+   "day": "2026-12-23",
+   "kind": "other",
+   "text": "devine Legea nr.232/2026"
   }
  ],
  "title": "Proiect de Lege pentru completarea Ordonanţei de urgenţă a Guvernului nr.57/2019 privind Codul administrativ",
