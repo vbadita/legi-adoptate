@@ -2,7 +2,10 @@
  "character": "ordinar",
  "decisional_chamber": "Camera Deputaților",
  "idp": 23427,
- "law": null,
+ "law": {
+  "day": "2026-12-28",
+  "number": "244/2026"
+ },
  "monitor": null,
  "number": "PL-x nr. 704/2026",
  "promulgation": null,
@@ -96,6 +99,11 @@
    "day": "2026-12-21",
    "kind": "deposited",
    "text": "depunere la Secretarul general pentru exercitarea dreptului de sesizare asupra constitutionalitatii legii"
+  },
+  {
+   "day": "2026-12-28",
+   "kind": "sent_to_president",
+   "text": "trimitere la Presedintele României pentru promulgare promulgata prin Decret nr. 986/2026 devine Legea nr.244/2026"
   }
  ],
  "title": "Proiect de Lege pentru modificarea art.3 din Legea nr.354/2022 privind protecţia sistemelor informatice ale autorităţilor şi instituţiilor publice în contextul invaziei declanşate de Federaţia Rusă împotriva Ucrainei",
