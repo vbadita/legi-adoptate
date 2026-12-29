@@ -1,0 +1,93 @@
+{
+ "character": "ordinar",
+ "decisional_chamber": "Camera Deputaților",
+ "idp": 23011,
+ "law": null,
+ "monitor": null,
+ "number": "PL-x nr. 102/2026",
+ "promulgation": null,
+ "rounds": [
+  {
+   "adopted_on": "2026-12-29",
+   "chamber": "Camera Deputaților",
+   "confirmed": false,
+   "public_vote": {
+    "abtineri": 10,
+    "chamber": "Camera Deputaților",
+    "contra": 77,
+    "day": "2026-12-29",
+    "nu_au_votat": 1,
+    "pentru": 137
+   },
+   "round": 1,
+   "steps": [
+    {
+     "chamber": "Senat",
+     "day": "2026-02-23",
+     "kind": "adopted",
+     "vote": null
+    },
+    {
+     "chamber": "Camera Deputaților",
+     "day": "2026-12-29",
+     "kind": "adopted",
+     "vote": {
+      "abtineri": 10,
+      "contra": 77,
+      "nu_au_votat": 1,
+      "pentru": 137
+     }
+    }
+   ]
+  }
+ ],
+ "senate": {
+  "number": "L576/2025",
+  "url": "https://senat.ro/legis/lista.aspx?nr_cls=L576&an_cls=2025#ListaDocumente"
+ },
+ "text_pdf": "https://www.cdep.ro/ords/pls/proiecte/docs?2026/pl102_pr102_26.pdf",
+ "timeline": [
+  {
+   "day": "2026-02-23",
+   "kind": "adopted",
+   "text": "adoptat de Senat ca urmare a depasirii termenului de adoptare, potrivit art.75 alin.(2) teza a III-a din Constitutia României republicata Forma adoptată de Senat CD"
+  },
+  {
+   "day": "2026-03-02",
+   "kind": "other",
+   "text": "prezentare în Biroul Permanent al Camerei Deputatilor Adresa Senatului Adresa iniţiatorului înregistrat la Camera Deputatilor pentru dezbatere trimis pentru raport la: Comisia pentru administraţie publică şi amenajarea teritoriului Comisia juridică, de disciplină şi imunităţi termen depunere amendamente: 12.03.2026 termen depunere raport: 24.03.2026 trimis pentru aviz la: Comisia pentru buget, finanţe şi bănci Comisia pentru industrii şi servicii Comisia pentru mediu şi echilibru ecologic"
+  },
+  {
+   "day": "2026-03-04",
+   "kind": "other",
+   "text": "Biroul permanent aproba solicitarea de sesizare în fond primita de la: Comisia pentru industrii şi servicii Notă trimis pentru raport la: Comisia pentru industrii şi servicii Comisia pentru administraţie publică şi amenajarea teritoriului Comisia juridică, de disciplină şi imunităţi termen depunere amendamente: 12.03.2026 termen depunere raport: 24.03.2026 trimis pentru aviz la: Comisia pentru buget, finanţe şi bănci Comisia pentru mediu şi echilibru ecologic"
+  },
+  {
+   "day": "2026-03-11",
+   "kind": "other",
+   "text": "primire aviz de la: Comisia pentru buget, finanţe şi bănci"
+  },
+  {
+   "day": "2026-11-25",
+   "kind": "other",
+   "text": "primire aviz de la: Comisia pentru mediu şi echilibru ecologic"
+  },
+  {
+   "day": "2026-12-16",
+   "kind": "other",
+   "text": "primire raport favorabil (51 amend. admise, 28 amend. respinse) de la: Comisia pentru industrii şi servicii Comisia pentru administraţie publică şi amenajarea teritoriului Comisia juridică, de disciplină şi imunităţi face parte din categoria legilor ordinare"
+  },
+  {
+   "day": "2026-12-28",
+   "kind": "other",
+   "text": "înscris pe ordinea de zi a plenului Camerei Deputatilor pentru sedinţa Camerei Deputaţilor din 28 - 29 decembrie 2026"
+  },
+  {
+   "day": "2026-12-29",
+   "kind": "adopted",
+   "text": "adoptat de Camera Deputatilor rezultat vot pentru=137, contra=77, abtineri=10, nu au votat=1 Forma adoptată de Cameră Forma pentru promulgare"
+  }
+ ],
+ "title": "Proiect de Lege pentru modificarea şi completarea Legii serviciilor comunitare de utilităţi publice nr.51/2006, a Legii serviciului de salubrizare a localităţilor nr.101/2006 şi a Legii serviciului de alimentare cu apă şi de canalizare nr.241/2006",
+ "url": "https://www.cdep.ro/ords/pls/proiecte/upl_pck2015.proiect?cam=2&idp=23011"
+}

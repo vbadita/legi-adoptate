@@ -1,0 +1,83 @@
+{
+ "character": "organic",
+ "decisional_chamber": "Camera Deputaților",
+ "idp": 23598,
+ "law": null,
+ "monitor": null,
+ "number": "Pl-x nr. 682/2026",
+ "promulgation": null,
+ "rounds": [
+  {
+   "adopted_on": "2026-12-29",
+   "chamber": "Camera Deputaților",
+   "confirmed": false,
+   "public_vote": {
+    "abtineri": 2,
+    "chamber": "Camera Deputaților",
+    "contra": 0,
+    "day": "2026-12-29",
+    "nu_au_votat": 1,
+    "pentru": 218
+   },
+   "round": 1,
+   "steps": [
+    {
+     "chamber": "Senat",
+     "day": "2026-10-14",
+     "kind": "rejected",
+     "vote": null
+    },
+    {
+     "chamber": "Camera Deputaților",
+     "day": "2026-12-29",
+     "kind": "adopted",
+     "vote": {
+      "abtineri": 2,
+      "contra": 0,
+      "nu_au_votat": 1,
+      "pentru": 218
+     }
+    }
+   ]
+  }
+ ],
+ "senate": {
+  "number": "L445/2026",
+  "url": "https://senat.ro/legis/lista.aspx?nr_cls=L445&an_cls=2026#ListaDocumente"
+ },
+ "text_pdf": "https://www.cdep.ro/ords/pls/proiecte/docs?2026/pl682_pr682_26.pdf",
+ "timeline": [
+  {
+   "day": "2026-10-14",
+   "kind": "rejected",
+   "text": "respinsa de catre Senat CD"
+  },
+  {
+   "day": "2026-10-19",
+   "kind": "other",
+   "text": "prezentare în Biroul Permanent al Camerei Deputatilor Adresa Senatului Adresa iniţiatorului înregistrat la Camera Deputatilor pentru dezbatere trimis pentru raport la: Comisia pentru muncă şi protecţie socială Comisia juridică, de disciplină şi imunităţi Comisia pentru egalitatea de şanse pentru femei şi bărbaţi termen depunere amendamente: 28.10.2026 termen depunere raport: 05.11.2026 trimis pentru aviz la: Comisia pentru buget, finanţe şi bănci Comisia pentru drepturile omului, culte şi proble"
+  },
+  {
+   "day": "2026-10-28",
+   "kind": "other",
+   "text": "primire aviz de la: Comisia pentru drepturile omului, culte şi problemele minorităţilor naţionale"
+  },
+  {
+   "day": "2026-12-23",
+   "kind": "other",
+   "text": "primire raport favorabil (125 amend. admise, 4 amend. respinse) de la: Comisia pentru muncă şi protecţie socială Comisia juridică, de disciplină şi imunităţi Comisia pentru egalitatea de şanse pentru femei şi bărbaţi face parte din categoria legilor organice"
+  },
+  {
+   "day": "2026-12-28",
+   "kind": "other",
+   "text": "înscris pe ordinea de zi a plenului Camerei Deputatilor pentru sedinţa Camerei Deputaţilor din 28 - 29 decembrie 2026"
+  },
+  {
+   "day": "2026-12-29",
+   "kind": "adopted",
+   "text": "adoptata de Camera Deputatilor rezultat vot pentru=218, contra=0, abtineri=2, nu au votat=1 Forma adoptată de Cameră Forma pentru promulgare"
+  }
+ ],
+ "title": "Propunere legislativă privind transparenţa salarială şi consolidarea aplicării principiului egalităţii de remunerare între femei şi bărbaţi pentru o muncă egală sau o muncă de valoare egală, precum şi pentru modificarea şi completarea unor acte normative",
+ "url": "https://www.cdep.ro/ords/pls/proiecte/upl_pck2015.proiect?cam=2&idp=23598"
+}

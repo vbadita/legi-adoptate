@@ -1,0 +1,15 @@
+{
+ "generated_at": "2026-12-29T18:40:38+00:00",
+ "idp": 23308,
+ "prompt_version": 5,
+ "reason": "gemini http 503",
+ "round": 1,
+ "scanned": false,
+ "source": {
+  "label": "camera: forma pentru promulgare",
+  "sha256": "5ac1d5664532fad4ea22b71b62a2aa74b355dd8b107d33f01e47b964bb8675aa",
+  "url": "https://www.cdep.ro/ords/pls/proiecte/docs?2026/pl691_pr691_26.pdf"
+ },
+ "status": "rejected",
+ "tries": 1
+}

@@ -1,0 +1,15 @@
+{
+ "generated_at": "2026-12-29T18:40:52+00:00",
+ "idp": 23481,
+ "prompt_version": 5,
+ "reason": "gemini http 503",
+ "round": 1,
+ "scanned": false,
+ "source": {
+  "label": "camera: forma pentru promulgare",
+  "sha256": "a6846ffbbcacb70c9debde16e9f7610ba889974938ec5abe6b6a51f48091aa9d",
+  "url": "https://www.cdep.ro/ords/pls/proiecte/docs?2026/pl568_pr568_26.pdf"
+ },
+ "status": "rejected",
+ "tries": 1
+}

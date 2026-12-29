@@ -1,0 +1,46 @@
+{
+ "attempts": 1,
+ "checked_against_text": true,
+ "explanation": {
+  "ce_se_schimba": [
+   {
+    "citat": "Plenul Consiliului Concurenţei este un organ colegial şi este format din 9 membri: un preşedinte, 2 vicepreşedinţi şi 6 consilieri de concurenţă, numiţi de cele două Camere reunite ale Parlamentului...",
+    "text": "Plenul Consiliului Concurenței este format din 9 membri, numiți de Parlament, la propunerea grupurilor parlamentare, a Președintelui și a prim-ministrului, după audierea în comisiile de specialitate."
+   },
+   {
+    "citat": "Cererile de emitere a avizelor şi autorizaţiilor de securitate la incendiu şi protecţie civilă, a acordurilor, a punctelor de vedere, însoţite de documentaţiile aferente, se depun exclusiv în format electronic...",
+    "text": "Cererile pentru avize și autorizații de securitate la incendiu se depun exclusiv în format electronic, semnate cu semnătură electronică calificată sau avansată."
+   },
+   {
+    "citat": "În condițiile prezentei legi, începând cu 1 iulie 2027, pentru contravențiile prevăzute la art. 45 pct. III lit. f), h) – j^1), l) – n), pct. IV lit. a), d) – h) și j) – s) și pct.V – XII nu se aplică sancțiunea avertisment.",
+    "text": "Începând cu 1 iulie 2027, pentru o serie de contravenții din domeniul prevenirii incendiilor nu se mai aplică sancțiunea avertismentului."
+   },
+   {
+    "citat": "Personalul Agenției Naționale de Cadastru și Publicitate Imobiliară și al instituțiilor subordonate, care este încadrat în baza contractului individual de muncă... constituie o categorie de personal contractual cu statut special...",
+    "text": "Personalul ANCPI și al instituțiilor subordonate încadrat cu contract individual de muncă devine personal contractual cu statut special."
+   }
+  ],
+  "cine_este_afectat": [
+   "Consiliul Concurenței",
+   "Operatorii economici și administratorii de clădiri",
+   "Inspectoratele pentru Situații de Urgență",
+   "Personalul Agenției Naționale de Cadastru și Publicitate Imobiliară"
+  ],
+  "de_cand": null,
+  "pe_scurt": "Legea aprobă Ordonanța de urgență a Guvernului nr. 17/2026 și aduce modificări privind regulile de securitate la incendiu, condițiile pentru autorizații, sancțiunile aplicate și statutul personalului de la Cadastru.",
+  "tip": "aprobarea unei ordonanțe",
+  "titlu_simplu": "Aprobare OUG nr. 17/2026 privind securitatea la incendiu și alte măsuri"
+ },
+ "generated_at": "2026-12-29T18:40:20+00:00",
+ "idp": 23214,
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": 5,
+ "round": 1,
+ "scanned": false,
+ "source": {
+  "label": "camera: forma pentru promulgare",
+  "sha256": "0f0b34302d573ef54ef5bfc41a7a3aab5aef8845eb557dca2a26be5a29624a00",
+  "url": "https://www.cdep.ro/ords/pls/proiecte/docs?2026/pl329_pr329_26.pdf"
+ },
+ "status": "ok"
+}

@@ -1,0 +1,45 @@
+{
+ "attempts": 1,
+ "checked_against_text": true,
+ "explanation": {
+  "ce_se_schimba": [
+   {
+    "citat": "Prin ordin european de păstrare a probelor electronice... se înțelege ordonanța emisă de procurorul care efectuează sau supraveghează urmărirea penală... încheierea pronunțată de judecătorul de cameră preliminară, instanța de judecată sau judecătorul delegat cu executarea.",
+    "text": "Autoritățile române emitordine de păstrare sau divulgare a probelor electronice prin procurori, judecători de drepturi și libertăți, judecători de cameră preliminară sau instanțe, în funcție de faza procesuală."
+   },
+   {
+    "citat": "În cazurile urgente... ordinele europene de păstrare sau divulgare a probelor electronice... pot fi emise de procurorul competent fără autorizarea judecătorului... procurorul are obligația ca, în termen de 48 de ore, să sesizeze judecătorul de drepturi și libertăți.",
+    "text": "În cazuri urgente, procurorul poate emite ordine de păstrare sau divulgare fără autorizarea judecătorului, având obligația să sesizeze judecătorul de drepturi și libertăți în termen de 48 de ore."
+   },
+   {
+    "citat": "Contestația se formulează în scris și se depune la autoritatea emitentă în termen de 3 zile de la primirea informării prevăzute la alin. (1). Contestația nu este suspensivă de executare.",
+    "text": "Persoana ale cărei date sunt solicitate poate depune contestație în scris la autoritatea emitentă în termen de 3 zile de la primirea informării."
+   },
+   {
+    "citat": "În cazul în care autoritatea de executare română constată că destinatarul nu s-a conformat în mod nejustificat... îi poate aplica acestuia amenda judiciară, în cuantum minim de 100.000 lei, până la 2% din cifra de afaceri anuală înregistrată de furnizorul de servicii la nivel mondial în exercițiul financiar precedent.",
+    "text": "Dacă un furnizor de servicii nu se conformează unui ordin fără motive acceptate, autoritatea română de executare îi poate aplica o amendă judiciară de la 100.000 lei până la 2% din cifra de afaceri anuală mondială."
+   }
+  ],
+  "cine_este_afectat": [
+   "Procurori și judecători",
+   "Furnizori de servicii care oferă servicii în Uniunea Europeană",
+   "Persoanele ale căror date sunt solicitate în proceduri penale"
+  ],
+  "de_cand": null,
+  "pe_scurt": "Legea stabilește regulile și autoritățile competente din România pentru emiterea, transmiterea și executarea ordinelor europene de păstrare și de divulgare a probelor electronice în cadrul procedurilor penale.",
+  "tip": "lege nouă",
+  "titlu_simplu": "Măsuri pentru ordinele europene de probe electronice în procesul penal"
+ },
+ "generated_at": "2026-12-29T18:40:43+00:00",
+ "idp": 23338,
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": 5,
+ "round": 1,
+ "scanned": false,
+ "source": {
+  "label": "camera: forma pentru promulgare",
+  "sha256": "25ce4e40d49b0b208db44ae7f3e700a542cc6382530eb2686efcd1eb0c2e433f",
+  "url": "https://www.cdep.ro/ords/pls/proiecte/docs?2026/pl467_pr467_26.pdf"
+ },
+ "status": "ok"
+}
