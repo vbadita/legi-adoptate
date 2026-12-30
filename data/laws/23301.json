@@ -10,7 +10,7 @@
   {
    "adopted_on": "2026-12-29",
    "chamber": "Camera Deputaților",
-   "confirmed": false,
+   "confirmed": true,
    "public_vote": {
     "abtineri": 42,
     "chamber": "Camera Deputaților",
@@ -95,7 +95,12 @@
   {
    "day": "2026-12-29",
    "kind": "adopted",
-   "text": "adoptat de Camera Deputatilor rezultat vot pentru=182, contra=0, abtineri=42, nu au votat=1 Forma adoptată de Cameră Forma pentru promulgare"
+   "text": "adoptat de Camera Deputatilor titlu: Lege pentru modificarea şi completarea Legii nr. 95/2006 privind reforma în domeniul sănătăţii rezultat vot pentru=182, contra=0, abtineri=42, nu au votat=1 Forma adoptată de Cameră Forma pentru promulgare PA"
+  },
+  {
+   "day": "2026-12-29",
+   "kind": "deposited",
+   "text": "depunere la Secretarul general pentru exercitarea dreptului de sesizare asupra constitutionalitatii legii"
   }
  ],
  "title": "Proiect de Lege pentru modificarea şi completarea Legii nr.95/2006 privind reforma în domeniul sănătăţii, republicată, cu modificările şi completările ulterioare, în materia telemedicinei şi pentru operaţionalizarea Sistemului naţional integrat de telemedicină prespitalicească - APS 116117",

@@ -10,7 +10,7 @@
   {
    "adopted_on": "2026-12-29",
    "chamber": "Camera Deputaților",
-   "confirmed": false,
+   "confirmed": true,
    "public_vote": {
     "abtineri": 10,
     "chamber": "Camera Deputaților",
@@ -80,12 +80,17 @@
   {
    "day": "2026-12-28",
    "kind": "other",
-   "text": "înscris pe ordinea de zi a plenului Camerei Deputatilor pentru sedinţa Camerei Deputaţilor din 28 - 29 decembrie 2026"
+   "text": "înscris pe ordinea de zi a plenului Camerei Deputatilor pentru sedinţa Camerei Deputaţilor din 28 - 29 decembrie 2026 dezbatere în plenul Camerei Deputatilor consultati stenograma sedintei"
   },
   {
    "day": "2026-12-29",
    "kind": "adopted",
-   "text": "adoptat de Camera Deputatilor rezultat vot pentru=137, contra=77, abtineri=10, nu au votat=1 Forma adoptată de Cameră Forma pentru promulgare"
+   "text": "adoptat de Camera Deputatilor titlu: Lege pentru modificarea Legii serviciilor comunitare de utilităţi publice nr. 51/2006 şi pentru modificarea şi completarea Legii serviciului de salubrizare a localităţilor nr. 101/2006 şi a Legii serviciului de alimentare cu apă şi de canalizare nr. 241/2006 rezultat vot pentru=137, contra=77, abtineri=10, nu au votat=1 Forma adoptată de Cameră Forma pentru promulgare PA"
+  },
+  {
+   "day": "2026-12-29",
+   "kind": "deposited",
+   "text": "depunere la Secretarul general pentru exercitarea dreptului de sesizare asupra constitutionalitatii legii"
   }
  ],
  "title": "Proiect de Lege pentru modificarea şi completarea Legii serviciilor comunitare de utilităţi publice nr.51/2006, a Legii serviciului de salubrizare a localităţilor nr.101/2006 şi a Legii serviciului de alimentare cu apă şi de canalizare nr.241/2006",

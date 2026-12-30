@@ -10,7 +10,7 @@
   {
    "adopted_on": "2026-12-29",
    "chamber": "Camera Deputaților",
-   "confirmed": false,
+   "confirmed": true,
    "public_vote": {
     "abtineri": 0,
     "chamber": "Camera Deputaților",
@@ -45,7 +45,7 @@
   "number": "L634/2025",
   "url": "https://senat.ro/legis/lista.aspx?nr_cls=L634&an_cls=2025#ListaDocumente"
  },
- "text_pdf": "https://www.cdep.ro/ords/pls/proiecte/docs?2026/pl125_pr125_26.pdf",
+ "text_pdf": "https://www.cdep.ro/ords/pls/proiecte/docs?pr125_26_(rev).pdf",
  "timeline": [
   {
    "day": "2026-02-23",
@@ -90,7 +90,12 @@
   {
    "day": "2026-12-29",
    "kind": "adopted",
-   "text": "adoptat de Camera Deputatilor rezultat vot pentru=227, contra=0, abtineri=0, nu au votat=1 Forma adoptată de Cameră Forma pentru promulgare"
+   "text": "adoptat de Camera Deputatilor titlu: Lege pentru modificarea Ordonanţei Guvernului nr. 33/2004 privind înfiinţarea, organizarea şi funcţionarea Agenţiei Române de Salvare a Vieţii Omeneşti pe Mare - ARSVOM rezultat vot pentru=227, contra=0, abtineri=0, nu au votat=1 Forma adoptată de Cameră Forma pentru promulgare PA"
+  },
+  {
+   "day": "2026-12-29",
+   "kind": "deposited",
+   "text": "depunere la Secretarul general pentru exercitarea dreptului de sesizare asupra constitutionalitatii legii"
   }
  ],
  "title": "Proiect de Lege pentru modificarea Ordonanţei Guvernului nr.33/2004 privind înfiinţarea, organizarea şi funcţionarea Agenţiei Române de Salvare a Vieţii Omeneşti pe Mare - ARSVOM",

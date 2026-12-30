@@ -1,44 +1,15 @@
 {
- "attempts": 1,
- "checked_against_text": true,
- "explanation": {
-  "ce_se_schimba": [
-   {
-    "citat": "principiul „fermoarului” – manevra prin care, în condiții de trafic aglomerat, vehiculele de pe banda sau drumul prioritar permit pătrunderea alternativă și ordonată a vehiculelor provenite de pe banda sau drumul secundar, pentru fluidizarea circulației și reducerea blocajelor.",
-    "text": "Se definește principiul fermoarului ca manevra prin care vehiculele de pe banda sau drumul prioritar permit pătrunderea alternativă și ordonată a vehiculelor de pe banda sau drumul secundar."
-   },
-   {
-    "citat": "conducătorii vehiculelor de pe banda adiacentă sunt obligați să permită, alternativ, vehiculelor de pe banda afectată să se încadreze pe banda adiacentă.",
-    "text": "Pe drumurile cu două benzi pe sens, dacă o bandă este blocată de un obstacol, o lucrare sau o îngustare, șoferii de pe banda liberă trebuie să lase alternativ un vehicul de pe banda afectată să intre."
-   },
-   {
-    "citat": "conducătorii vehiculelor de pe artera principală sunt obligați să permită, alternativ, cu respectarea principiului „fermoarului”, pătrunderea în drumul principal a unui vehicul de pe drumul secundar, în condiții de siguranță.",
-    "text": "În localități, când un drum secundar dă într-o arteră principală fără semafoare, iar pe artera principală este o coloană de mașini, șoferii de acolo trebuie să lase alternativ un vehicul de pe drumul secundar să intre."
-   },
-   {
-    "citat": "nerespectarea dispozițiilor art. 42 alin. (2) și ale art. 57 alin. (5);",
-    "text": "Nerespectarea noilor reguli privind trecerea alternativă la obstacole sau intersecții constituie contravenție."
-   }
-  ],
-  "cine_este_afectat": [
-   "conducătorii auto",
-   "pietonii și participanții la trafic"
-  ],
-  "de_cand": null,
-  "pe_scurt": "Legea introduce principiul fermoarului în circulația rutieră. Șoferii sunt obligați să permită trecerea alternativă a vehiculelor în caz de blocaje, obstacole sau la ieșirea de pe un drum secundar.",
-  "tip": "modificarea unor legi",
-  "titlu_simplu": "Regula fermoarului în trafic"
- },
- "generated_at": "2026-12-29T18:39:51+00:00",
+ "generated_at": "2026-12-30T18:40:18+00:00",
  "idp": 22458,
- "model": "gemini-3.5-flash-lite",
  "prompt_version": 5,
+ "reason": "gemini http 503",
  "round": 1,
  "scanned": false,
  "source": {
   "label": "camera: forma pentru promulgare",
-  "sha256": "a925a199eb070eebfbcb786fc9f9800ed595bd6461ca611c9c4d2ae021cf98dc",
-  "url": "https://www.cdep.ro/ords/pls/proiecte/docs?2025/pl221_pr221_25_(1).pdf"
+  "sha256": "ac0c3f835706194aa1ba984f6acb3cd0848758795623e9de7b004e06fb5aab72",
+  "url": "https://www.cdep.ro/ords/pls/proiecte/docs?pr221_25_(rev).pdf"
  },
- "status": "ok"
+ "status": "rejected",
+ "tries": 1
 }

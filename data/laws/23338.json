@@ -10,7 +10,7 @@
   {
    "adopted_on": "2026-12-29",
    "chamber": "Camera Deputaților",
-   "confirmed": false,
+   "confirmed": true,
    "public_vote": {
     "abtineri": 4,
     "chamber": "Camera Deputaților",
@@ -80,7 +80,17 @@
   {
    "day": "2026-12-29",
    "kind": "adopted",
-   "text": "adoptat de Camera Deputatilor rezultat vot pentru=223, contra=0, abtineri=4, nu au votat=1 Forma adoptată de Cameră Forma pentru promulgare"
+   "text": "adoptat de Camera Deputatilor rezultat vot pentru=223, contra=0, abtineri=4, nu au votat=1 Forma adoptată de Cameră Forma pentru promulgare PA"
+  },
+  {
+   "day": "2026-12-29",
+   "kind": "deposited",
+   "text": "depunere la Secretarul general pentru exercitarea dreptului de sesizare asupra constitutionalitatii legii"
+  },
+  {
+   "day": "2026-12-31",
+   "kind": "sent_to_president",
+   "text": "trimitere la Presedintele României pentru promulgare"
   }
  ],
  "title": "Proiect de Lege pentru stabilirea unor măsuri de punere în aplicare a Regulamentului (UE) 2023/1543 al Parlamentului European şi al Consiliului din 12 iulie 2023 privind ordinele europene de divulgare a probelor electronice şi ordinele europene de păstrare a probelor electronice în cadrul procedurilor penale şi pentru executarea pedepselor privative de libertate în urma unor proceduri penale",

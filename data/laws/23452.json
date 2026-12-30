@@ -6,7 +6,11 @@
   "day": "2026-12-23",
   "number": "232/2026"
  },
- "monitor": null,
+ "monitor": {
+  "day": "2026-12-23",
+  "number": "1050/2026",
+  "verified": false
+ },
  "number": "PL-x nr. 529/2026",
  "promulgation": null,
  "rounds": [
@@ -93,7 +97,7 @@
   {
    "day": "2026-12-23",
    "kind": "other",
-   "text": "devine Legea nr.232/2026"
+   "text": "devine Legea nr. 232/2026"
   }
  ],
  "title": "Proiect de Lege pentru completarea Ordonanţei de urgenţă a Guvernului nr.57/2019 privind Codul administrativ",

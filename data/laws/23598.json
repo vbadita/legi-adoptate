@@ -10,7 +10,7 @@
   {
    "adopted_on": "2026-12-29",
    "chamber": "Camera Deputaților",
-   "confirmed": false,
+   "confirmed": true,
    "public_vote": {
     "abtineri": 2,
     "chamber": "Camera Deputaților",
@@ -75,7 +75,12 @@
   {
    "day": "2026-12-29",
    "kind": "adopted",
-   "text": "adoptata de Camera Deputatilor rezultat vot pentru=218, contra=0, abtineri=2, nu au votat=1 Forma adoptată de Cameră Forma pentru promulgare"
+   "text": "adoptata de Camera Deputatilor titlu: Lege privind consolidarea aplicării principiului egalităţii de remunerare pentru muncă egală sau muncă de valoare egală între femei şi bărbaţi, prin măsuri de transparenţă salarială, precum şi pentru modificarea şi completarea unor acte normative rezultat vot pentru=218, contra=0, abtineri=2, nu au votat=1 Forma adoptată de Cameră Forma pentru promulgare PA"
+  },
+  {
+   "day": "2026-12-29",
+   "kind": "deposited",
+   "text": "depunere la Secretarul general pentru exercitarea dreptului de sesizare asupra constitutionalitatii legii"
   }
  ],
  "title": "Propunere legislativă privind transparenţa salarială şi consolidarea aplicării principiului egalităţii de remunerare între femei şi bărbaţi pentru o muncă egală sau o muncă de valoare egală, precum şi pentru modificarea şi completarea unor acte normative",

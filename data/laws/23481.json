@@ -10,7 +10,7 @@
   {
    "adopted_on": "2026-12-29",
    "chamber": "Camera Deputaților",
-   "confirmed": false,
+   "confirmed": true,
    "public_vote": {
     "abtineri": 9,
     "chamber": "Camera Deputaților",
@@ -80,7 +80,12 @@
   {
    "day": "2026-12-29",
    "kind": "adopted",
-   "text": "adoptat de Camera Deputatilor rezultat vot pentru=216, contra=1, abtineri=9, nu au votat=1 Forma adoptată de Cameră Forma pentru promulgare"
+   "text": "adoptat de Camera Deputatilor rezultat vot pentru=216, contra=1, abtineri=9, nu au votat=1 Forma adoptată de Cameră Forma pentru promulgare PA"
+  },
+  {
+   "day": "2026-12-29",
+   "kind": "deposited",
+   "text": "depunere la Secretarul general pentru exercitarea dreptului de sesizare asupra constitutionalitatii legii"
   }
  ],
  "title": "Proiect de Lege pentru modificarea Legii cetăţeniei române nr.21/1991",

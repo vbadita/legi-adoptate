@@ -10,7 +10,7 @@
   {
    "adopted_on": "2026-12-29",
    "chamber": "Camera Deputaților",
-   "confirmed": false,
+   "confirmed": true,
    "public_vote": {
     "abtineri": 3,
     "chamber": "Camera Deputaților",
@@ -85,7 +85,12 @@
   {
    "day": "2026-12-29",
    "kind": "adopted",
-   "text": "adoptat de Camera Deputatilor rezultat vot pentru=220, contra=0, abtineri=3, nu au votat=2 Forma adoptată de Cameră Forma pentru promulgare"
+   "text": "adoptat de Camera Deputatilor rezultat vot pentru=220, contra=0, abtineri=3, nu au votat=2 Forma adoptată de Cameră Forma pentru promulgare PA"
+  },
+  {
+   "day": "2026-12-29",
+   "kind": "deposited",
+   "text": "depunere la Secretarul general pentru exercitarea dreptului de sesizare asupra constitutionalitatii legii"
   }
  ],
  "title": "Proiect de Lege pentru modificarea art.13 din Ordonanţa de urgenţă a Guvernului nr.49/2019 privind activităţile de transport alternativ cu autoturism şi conducător auto",

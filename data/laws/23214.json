@@ -10,7 +10,7 @@
   {
    "adopted_on": "2026-12-29",
    "chamber": "Camera Deputaților",
-   "confirmed": false,
+   "confirmed": true,
    "public_vote": {
     "abtineri": 0,
     "chamber": "Camera Deputaților",
@@ -100,7 +100,12 @@
   {
    "day": "2026-12-29",
    "kind": "adopted",
-   "text": "proiectul de lege pentru aprobarea ordonantei de urgenta adoptat de Camera Deputatilor rezultat vot pentru=228, contra=0, abtineri=0, nu au votat=1 Forma adoptată de Cameră Forma pentru promulgare"
+   "text": "proiectul de lege pentru aprobarea ordonantei de urgenta adoptat de Camera Deputatilor rezultat vot pentru=228, contra=0, abtineri=0, nu au votat=1 Forma adoptată de Cameră Forma pentru promulgare PA"
+  },
+  {
+   "day": "2026-12-29",
+   "kind": "deposited",
+   "text": "depunere la Secretarul general pentru exercitarea dreptului de sesizare asupra constitutionalitatii legii trimitere la Presedintele României pentru promulgare"
   }
  ],
  "title": "Proiect de Lege pentru aprobarea Ordonanţei de urgenţă a Guvernului nr.17/2026 privind modificarea şi completarea unor acte normative",

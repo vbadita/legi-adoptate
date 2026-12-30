@@ -10,7 +10,7 @@
   {
    "adopted_on": "2026-12-29",
    "chamber": "Camera Deputaților",
-   "confirmed": false,
+   "confirmed": true,
    "public_vote": {
     "abtineri": 1,
     "chamber": "Camera Deputaților",
@@ -45,7 +45,7 @@
   "number": "L133/2025",
   "url": "https://senat.ro/legis/lista.aspx?nr_cls=L133&an_cls=2025#ListaDocumente"
  },
- "text_pdf": "https://www.cdep.ro/ords/pls/proiecte/docs?2025/pl221_pr221_25_(1).pdf",
+ "text_pdf": "https://www.cdep.ro/ords/pls/proiecte/docs?pr221_25_(rev).pdf",
  "timeline": [
   {
    "day": "2025-06-24",
@@ -75,7 +75,12 @@
   {
    "day": "2026-12-29",
    "kind": "adopted",
-   "text": "adoptat de Camera Deputatilor rezultat vot pentru=228, contra=0, abtineri=1, nu au votat=1 Forma adoptată de Cameră Forma pentru promulgare"
+   "text": "adoptat de Camera Deputatilor rezultat vot pentru=228, contra=0, abtineri=1, nu au votat=1 Forma adoptată de Cameră Forma pentru promulgare PA"
+  },
+  {
+   "day": "2026-12-29",
+   "kind": "deposited",
+   "text": "depunere la Secretarul general pentru exercitarea dreptului de sesizare asupra constitutionalitatii legii"
   }
  ],
  "title": "Proiect de Lege pentru modificarea şi completarea Ordonanţei de urgenţă a Guvernului nr.195/2002 privind circulaţia pe drumurile publice",

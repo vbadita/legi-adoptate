@@ -1,8 +1,40 @@
 {
- "generated_at": "2026-12-29T18:40:52+00:00",
+ "attempts": 1,
+ "checked_against_text": true,
+ "explanation": {
+  "ce_se_schimba": [
+   {
+    "citat": "Ordinul de respingere a cererii de acordare sau redobândire a cetăţeniei române poate fi atacat, în termen de 15 zile de la data comunicării, la secţia de contencios administrativ şi fiscal a tribunalului...",
+    "text": "Ordinul de respingere a cererii de acordare sau redobândire a cetățeniei poate fi atacat în 15 zile la tribunal."
+   },
+   {
+    "citat": "Ordinul de respingere a cererii de renunţare la cetățenia română poate fi atacat, în termen de 15 zile de la data comunicării, la secţia de contencios administrativ şi fiscal a tribunalului...",
+    "text": "Ordinul de respingere a cererii de renunțare la cetățenia română poate fi atacat în 15 zile la tribunal."
+   },
+   {
+    "citat": "Ordinul poate fi atacat, în termen de 15 zile de la data comunicării, la secția de contencios administrativ și fiscal a curții de apel... Hotărârea pronunțată este definitivă.",
+    "text": "Anumite ordine pot fi atacate în 15 zile la curtea de apel, iar hotărârea este definitivă."
+   },
+   {
+    "citat": "Litigiile privind refuzul nejustificat al emiterii actelor administrative, precum şi litigiile privind actele emise... sunt de competența secției de contencios administrativ şi fiscal a tribunalului...",
+    "text": "Litigiile privind refuzul de emitere a actelor, actele emise sau cererile nesoluționate la timp sunt de competența tribunalului."
+   }
+  ],
+  "cine_este_afectat": [
+   "Persoanele care cer acordarea sau redobândirea cetățeniei române",
+   "Persoanele care cer renunțarea la cetățenia română",
+   "Autoritatea Națională pentru Cetățenie",
+   "Instanțele de judecată"
+  ],
+  "de_cand": null,
+  "pe_scurt": "Legea modifică regulile privind contestarea în instanță a ordinelor legate de cetățenia română și a litigiilor care țin de această lege.",
+  "tip": "modificarea unor legi",
+  "titlu_simplu": "Modificarea Legii cetăţeniei române nr. 21/1991"
+ },
+ "generated_at": "2026-12-30T18:40:44+00:00",
  "idp": 23481,
+ "model": "gemini-3.5-flash-lite",
  "prompt_version": 5,
- "reason": "gemini http 503",
  "round": 1,
  "scanned": false,
  "source": {
@@ -10,6 +42,5 @@
   "sha256": "a6846ffbbcacb70c9debde16e9f7610ba889974938ec5abe6b6a51f48091aa9d",
   "url": "https://www.cdep.ro/ords/pls/proiecte/docs?2026/pl568_pr568_26.pdf"
  },
- "status": "rejected",
- "tries": 1
+ "status": "ok"
 }
