@@ -1,8 +1,44 @@
 {
- "generated_at": "2026-12-30T18:40:29+00:00",
+ "attempts": 1,
+ "checked_against_text": true,
+ "explanation": {
+  "ce_se_schimba": [
+   {
+    "citat": "Furnizarea serviciilor medicale prin telemedicină se realizează numai dacă, potrivit stării clinice a pacientului, ghidurilor și protocoalelor de practică medicală aprobate potrivit legii... actul medical poate fi efectuat în siguranță fără examinare fizică directă; în caz contrar, profesionistul din domeniul sănătății are obligația de a îndruma pacientul, fără întârziere, către o consultație în prezența fizică a acestuia ori către serviciile de urgență...",
+    "text": "Furnizarea serviciilor prin telemedicină se face doar dacă starea pacientului permite acest lucru în siguranță fără examinare fizică; altfel, pacientul este ndrumat spre o consultație fizică sau urgențe."
+   },
+   {
+    "citat": "Se înființează Sistemul național integrat de telemedicină prespitalicească – Asistență medicală non-stop cu număr unic, denumit în continuare APS 116117, serviciu public de interes național, organizat, coordonat și controlat de Ministerul Sănătății.",
+    "text": "Se înființează Sistemul național integrat de telemedicină prespitalicească APS 116117, un serviciu public non-stop cu număr unic, destinat afecțiunilor care nu pun viața în pericol."
+   },
+   {
+    "citat": "Apelarea abuzivă a numărului 116117 constituie contravenție și se sancționează potrivit dispozițiilor Ordonanței de urgență a Guvernului nr. 34/2008... privind apelarea abuzivă a numărului unic pentru apeluri de urgență 112, care se aplică în mod corespunzător.",
+    "text": "Apelarea abuzivă a numărului 116117 este considerată contravenție și se sancționează conform regulilor aplicate pentru numărul de urgență 112."
+   },
+   {
+    "citat": "asigurarea, la cererea pacientului, a accesului la un rezumat al actului medical efectuat prin telemedicină, în format electronic și într-un limbaj clar...",
+    "text": "Pacientul are dreptul să primească un rezumat al actului medical efectuat prin telemedicină, în format electronic și într-un limbaj clar, la cerere."
+   },
+   {
+    "citat": "asigurarea unei proceduri de primire și soluționare a sesizărilor și reclamațiilor privind serviciile medicale furnizate prin telemedicină, cu comunicarea răspunsului în termen de cel mult 30 de zile de la înregistrare.",
+    "text": "Sesizările și reclamațiile privind serviciile medicale prin telemedicină trebuie soluționate și răspunsul comunicat în cel mult 30 de zile de la înregistrare."
+   }
+  ],
+  "cine_este_afectat": [
+   "Pacienții care folosesc servicii medicale la distanță sau telemedicină",
+   "Medicii și asistenții medicali care acordă servicii medicale prin telemedicină sau în cadrul APS 116117",
+   "Serviciile de ambulanță și Serviciul de Telecomunicații Speciale (STS)",
+   "Farmaciile comunitare și oficinele locale de distribuție"
+  ],
+  "de_cand": null,
+  "pe_scurt": "Legea reglementează condițiile în care se furnizează serviciile medicale prin telemedicină și creează Sistemul național integrat de telemedicină prespitalicească APS 116117 pentru afecțiuni care nu pun viața în pericol.",
+  "tip": "modificarea unor legi",
+  "titlu_simplu": "Reguli noi privind telemedicina și înființarea serviciului APS 116117"
+ },
+ "generated_at": "2026-12-31T18:40:04+00:00",
  "idp": 23301,
+ "model": "gemini-3.5-flash-lite",
  "prompt_version": 5,
- "reason": "gemini http 503",
  "round": 1,
  "scanned": false,
  "source": {
@@ -10,6 +46,5 @@
   "sha256": "42f56aaaf0765786673105cc37a81ae7cb7b07cc3e3aa9d67919da643a1517b8",
   "url": "https://www.cdep.ro/ords/pls/proiecte/docs?2026/pl436_pr436_26.pdf"
  },
- "status": "rejected",
- "tries": 2
+ "status": "ok"
 }

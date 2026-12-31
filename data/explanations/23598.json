@@ -1,8 +1,40 @@
 {
- "generated_at": "2026-12-30T18:40:50+00:00",
+ "attempts": 2,
+ "checked_against_text": true,
+ "explanation": {
+  "ce_se_schimba": [
+   {
+    "citat": "Angajatorii au obligația de a furniza candidaților la ocuparea unui loc de muncă... informații cu privire la: a) nivelul inițial de remunerare sau intervalul de remunerare aferent postului, precum și, după caz, componentele complementare sau variabile...",
+    "text": "Angajatorii trebuie să informeze candidații la un post despre nivelul sau intervalul de remunerare și componentele complementare, direct în anunț sau înainte de interviu."
+   },
+   {
+    "citat": "În cadrul procedurii de ocupare a unui loc de muncă vacant, se interzice angajatorilor solicitarea de informații cu privire la nivelul de remunerare al candidaților, din cadrul raporturilor lor de muncă curente sau anterioare.",
+    "text": "Se interzice angajatorilor să ceară candidaților informații despre salariul de la locurile de muncă actuale sau anterioare."
+   },
+   {
+    "citat": "Angajatorii au obligația de a pune la dispoziția lucrătorilor în cadrul unității... criteriile utilizate pentru stabil... Prevederile alin. (1) nu se aplică angajatorilor care au mai puțin de 50 de lucrători.",
+    "text": "Angajatorii cu cel puțin 50 de lucrători trebuie să pună la dispoziția acestora criteriile obiective și neutre folosite pentru stabilirea salariilor."
+   },
+   {
+    "citat": "Contravențiile prevăzute la alin. (1) se sancționează cu amendă de la trei salarii minime brute pe țară garantate în plată la cinci salarii minime brute pe țară garantate în plată...",
+    "text": "Contravențiile legate de transparență și raportare se sancționează cu amendă de la trei la cinci salarii minime brute pe țară."
+   }
+  ],
+  "cine_este_afectat": [
+   "angajatorii din sectorul public și privat",
+   "lucrătorii, funcționarii publici și cadrele militare",
+   "candidații la ocuparea unui loc de muncă",
+   "instituțiile de control și monitorizare"
+  ],
+  "de_cand": null,
+  "pe_scurt": "Legea stabilește reguli de transparență salarială pentru a garanta egalitatea de remunerare între femei și bărbați pentru muncă egală sau de valoare egală, modificând Codul muncii și alte acte normative.",
+  "tip": "modificarea unor legi",
+  "titlu_simplu": "Transparența salarială și egalitatea de remunerare între femei și bărbați"
+ },
+ "generated_at": "2026-12-31T18:40:15+00:00",
  "idp": 23598,
+ "model": "gemini-3.5-flash-lite",
  "prompt_version": 5,
- "reason": "gemini http 503",
  "round": 1,
  "scanned": false,
  "source": {
@@ -10,6 +42,5 @@
   "sha256": "a40cfdac1aaced4882cd20c2f688c8479bea1623b982fad5687019b52db5cca4",
   "url": "https://www.cdep.ro/ords/pls/proiecte/docs?2026/pl682_pr682_26.pdf"
  },
- "status": "rejected",
- "tries": 2
+ "status": "ok"
 }

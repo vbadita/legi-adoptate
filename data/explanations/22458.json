@@ -1,8 +1,37 @@
 {
- "generated_at": "2026-12-30T18:40:18+00:00",
+ "attempts": 1,
+ "checked_against_text": true,
+ "explanation": {
+  "ce_se_schimba": [
+   {
+    "citat": "25^1. principiul «fermoarului» – manevra prin care, în condiții de trafic aglomerat, vehiculele de pe banda sau drumul prioritar permit pătrunderea alternativă și ordonată a vehiculelor provenite de pe banda sau drumul secundar, pentru fluidizarea circulației și reducerea blocajelor;",
+    "text": "Se introduce definiția oficială a principiului fermoarului ca manevră de pătrundere alternativă și ordonată a vehiculelor în trafic aglomerat."
+   },
+   {
+    "citat": "conducătorii vehiculelor de pe banda adiacentă sunt obligați să permită, alternativ, vehiculelor de pe banda afectată să se încadreze pe banda adiacentă.",
+    "text": "Pe drumurile cu două benzi pe sens, dacă o bandă este blocată de un obstacol, o lucrare sau o îngustare, șoferii de pe banda liberă trebuie să lase alternativ vehiculele de pe banda afectată să treacă."
+   },
+   {
+    "citat": "conducătorii vehiculelor de pe artera principală sunt obligați să permită, alternativ, cu respectarea principiului «fermoarului», pătrunderea în drumul principal a unui vehicul de pe drumul secundar",
+    "text": "În localități, la intersecțiile fără semaforizare unde pe artera principală este coloană, șoferii de pe drumul principal trebuie să lase alternativ un vehicul să intre de pe drumul secundar."
+   },
+   {
+    "citat": "19. nerespectarea dispozițiilor art. 42 alin. (2) și ale art. 57 alin. (5).",
+    "text": "Nerespectarea noilor obligații privind trecerea alternativă constituie contravenție."
+   }
+  ],
+  "cine_este_afectat": [
+   "Conducătorii auto care circulă pe drumurile publice"
+  ],
+  "de_cand": null,
+  "pe_scurt": "Legea introduce așa-numitul «principiu al fermoarului» în circulația rutieră, obligând șoferii să permită intrarea alternativă a vehiculelor în zonele cu blocaje, obstacole sau intersecții aglomerate din localități. Nerespectarea acestei reguli devine contravenție.",
+  "tip": "modificarea unor legi",
+  "titlu_simplu": "Reguli pentru principiul fermoarului în trafic"
+ },
+ "generated_at": "2026-12-31T18:39:59+00:00",
  "idp": 22458,
+ "model": "gemini-3.5-flash-lite",
  "prompt_version": 5,
- "reason": "gemini http 503",
  "round": 1,
  "scanned": false,
  "source": {
@@ -10,6 +39,5 @@
   "sha256": "ac0c3f835706194aa1ba984f6acb3cd0848758795623e9de7b004e06fb5aab72",
   "url": "https://www.cdep.ro/ords/pls/proiecte/docs?pr221_25_(rev).pdf"
  },
- "status": "rejected",
- "tries": 1
+ "status": "ok"
 }

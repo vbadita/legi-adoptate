@@ -1,8 +1,43 @@
 {
- "generated_at": "2026-12-30T18:40:23+00:00",
+ "attempts": 1,
+ "checked_against_text": true,
+ "explanation": {
+  "ce_se_schimba": [
+   {
+    "citat": "a) duce la îndeplinire obligațiile ce revin statului român prin convențiile și acordurile internaționale la care acesta este parte, referitoare la ocrotirea vieții omenești, căutarea și salvarea pe mare, prevenirea poluării, pregătirea, acțiunea și cooperarea împotriva poluării;",
+    "text": "ARSVOM duce la îndeplinire obligațiile statului român privind ocrotirea vieții omenești, căutarea și salvarea pe mare, prevenirea și acțiunea împotriva poluării, conform convențiilor internaționale."
+   },
+   {
+    "citat": "b) îndeplinește sarcinile ce îi revin din Planul național de pregătire, răspuns și cooperate în caz de poluare marină, precum și apărarea împotriva dezastrelor: ... c) execută intervenții în caz de poluare, conform obligațiilor ce revin statului român prin convențiile și acordurile internaționale la care acesta este parte.",
+    "text": "Agenția îndeplinește sarcinile din Planul național de pregătire, răspuns și cooperare în caz de poluare marină și apărare împotriva dezastrelor și execută intervenții în caz de poluare."
+   },
+   {
+    "citat": "ARSVOM poate desfășura, pe bază contractuală, următoarele activități, fără a aduce atingere îndeplinirii atribuțiilor prevăzute la art. 2: a) efectuarea operațiunilor de căutare, asistență și salvare maritimă și fluvială; ... h) stingerea incendiilor; i) spargerea gheții în posturi și pe căile navigabile.",
+    "text": "ARSVOM poate desfășura pe bază contractuală activități precum salvare maritimă și fluvială, dezeşuarea navelor, combaterea poluării, prestații de scafandrerie, stingerea incendiilor sau spargerea gheții."
+   },
+   {
+    "citat": "Activitățile contractuale prevăzute la alin. (1) se realizează fără a afecta în niciun moment capacitatea de reacție operativă permanentă (24/7) a navelor destinate misiunilor de Căutare și Salvare, care dețin prioritate absolută.",
+    "text": "Activitățile contractuale se realizează fără a afecta capacitatea de reacție operativă permanentă (24/7) a navelor de Căutare și Salvare, care au prioritate absolută."
+   },
+   {
+    "citat": "Finanțarea cheltuielilor curente și de capital ale ARSVOM se asigură din venituri proprii și sume alocate de la bugetul de stat prin bugetul autorității administrației publice centrale responsabile în domeniul transporturilor.",
+    "text": "Finanțarea cheltuielilor curente și de capital ale ARSVOM se asigură din venituri proprii și sume alocate de la bugetul de stat prin ministerul responsabil cu transporturile."
+   }
+  ],
+  "cine_este_afectat": [
+   "Agenția Română de Salvare a Vieții Omenești pe Mare - ARSVOM",
+   "Instituțiile publice și companiile de stat care încheie contracte cu ARSVOM",
+   "Operatorii din domeniul transportului naval și turismului nautic"
+  ],
+  "de_cand": null,
+  "pe_scurt": "Legea modifică atribuțiile Agenției Române de Salvare a Vieții Omenești pe Mare (ARSVOM) privind salvarea pe mare și prevenirea poluării, stabilește activitățile contractuale pe care le poate desfășura și modul de finanțare a cheltuielilor acesteia.",
+  "tip": "modificarea unor legi",
+  "titlu_simplu": "Modificarea legii privind Agenția Română de Salvare a Vieții Omenești pe Mare"
+ },
+ "generated_at": "2026-12-31T18:40:01+00:00",
  "idp": 23016,
+ "model": "gemini-3.5-flash-lite",
  "prompt_version": 5,
- "reason": "gemini http 503",
  "round": 1,
  "scanned": false,
  "source": {
@@ -10,6 +45,5 @@
   "sha256": "65b1fb22b957fe6cceae96b150a4e71f3a3c8b8a31f971adb914610d003354ff",
   "url": "https://www.cdep.ro/ords/pls/proiecte/docs?pr125_26_(rev).pdf"
  },
- "status": "rejected",
- "tries": 1
+ "status": "ok"
 }
